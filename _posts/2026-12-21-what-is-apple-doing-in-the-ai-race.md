@@ -105,7 +105,7 @@ Does that mean Apple stopped caring about Siri? No. Ternus has reportedly [pushe
 
 They don't care which agent you choose. They care which phone you choose. Mac over a Windows laptop. iPhone over an Android. iPad over a Galaxy Tab. AirPods over whatever else.
 
-That's why it's so cheap for them. They're not fighting for something they might have already lost. They let everyone else fight, let the market decide who's first and who's second, and then make sure the winner runs best on their devices.
+That's why it's so cheap for them. They're not fighting for something they might have already lost. They let everyone else fight, let the market decide who's first and who's second, and then make sure the winner works best on their devices.
 
 ## Room to miss
 
@@ -153,7 +153,7 @@ I think they are going for that generational leap with Claude, for sure. And I w
 
 Apple isn't safe though. If the models are good enough, then AI turns into a component. Components flow through whoever owns the customer. They're not untouchable, see? If someone ships that generational leap and makes it exclusive, the game changes.
 
-But I wouldn't say they're being threatened. I don't think they are. If this AI race were to be put into a cause and effect way, I'd say Apple is always the consequence. Every lab that wins a round makes an agent that wants to run on an iPhone.
+But I wouldn't say they're being threatened. I don't think they are. If this AI race were to be put into a cause and effect way, I'd say Apple is always the consequence. Every lab that wins a round makes an agent that wants into the iPhone.
 
 They have been silently holding the endgame. They silently held their positions while everyone was too busy looking at NVIDIA and these frontier labs.
 

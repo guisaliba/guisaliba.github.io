@@ -105,7 +105,7 @@ Isso quer dizer que a Apple parou de se importar com a Siri? Não. O Ternus teri
 
 Ela não se importa com qual agente você escolhe. Ela se importa com qual celular você escolhe. Mac em vez de um notebook com Windows. iPhone em vez de um Android. iPad em vez de um Galaxy Tab. AirPods em vez de qualquer outro.
 
-É por isso que sai tão barato para ela. Ela não está brigando por algo que talvez já tenha perdido. Ela deixa todo mundo brigar, deixa o mercado decidir quem é o primeiro e quem é o segundo, e depois garante que o vencedor rode melhor nos aparelhos dela.
+É por isso que sai tão barato para ela. Ela não está brigando por algo que talvez já tenha perdido. Ela deixa todo mundo brigar, deixa o mercado decidir quem é o primeiro e quem é o segundo, e depois garante que o vencedor funcione melhor nos aparelhos dela.
 
 ## Espaço para errar
 
@@ -153,7 +153,7 @@ Acho que ela está indo atrás desse salto de geração com o Claude, com certez
 
 Mas a Apple não está segura. Se os modelos forem bons o suficiente, a IA vira um componente. Componentes passam por quem é dono do cliente. Ela não é intocável, entende? Se alguém lançar esse salto de geração e fizer dele um exclusivo, o jogo muda.
 
-Mas eu não diria que ela está sendo ameaçada. Acho que não está. Se essa corrida da IA fosse colocada em termos de causa e efeito, eu diria que a Apple é sempre a consequência. Todo laboratório que ganha uma rodada cria um agente que quer rodar num iPhone.
+Mas eu não diria que ela está sendo ameaçada. Acho que não está. Se essa corrida da IA fosse colocada em termos de causa e efeito, eu diria que a Apple é sempre a consequência. Todo laboratório que ganha uma rodada cria um agente que quer entrar no iPhone.
 
 Ela vem segurando o fim de jogo em silêncio. Segurou suas posições em silêncio enquanto todo mundo estava ocupado demais olhando para a NVIDIA e para esses laboratórios de fronteira.
 
