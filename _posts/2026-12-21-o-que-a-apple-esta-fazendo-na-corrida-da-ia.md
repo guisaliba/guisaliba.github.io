@@ -1,5 +1,5 @@
 ---
-title: "O que a Apple está fazendo na corrida da IA?"
+title: "A Apple está ganhando a corrida da IA sem correr"
 date: 2026-12-21
 lang: pt-BR
 translation_key: what-is-apple-doing-in-the-ai-race

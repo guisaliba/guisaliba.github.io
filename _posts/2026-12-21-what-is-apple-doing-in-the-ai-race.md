@@ -1,5 +1,5 @@
 ---
-title: "What is Apple doing in the AI race?"
+title: "Apple is winning the AI race by not racing it"
 date: 2026-12-21
 lang: en
 translation_key: what-is-apple-doing-in-the-ai-race
