@@ -4,7 +4,7 @@ date: 2026-12-21
 lang: en
 translation_key: what-is-apple-doing-in-the-ai-race
 permalink: /blog/2026/12/21/what-is-apple-doing-in-the-ai-race/
-reading_time: 12
+reading_time: 14
 tags: [AI, economy]
 description: "Apple chose not to race for AI. I think they're winning it anyway, by building the track every agent has to run on."
 cover_image: /assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg
@@ -17,21 +17,21 @@ image:
 
 ## TL;DR
 
-Every frontier lab is racing for the same thing: to be the assistant you talk to first every morning. They're burning hundreds of billions of dollars to trade a lead that changes hands every few weeks. Apple isn't running that race. They're building the track. Agents can do a lot from the cloud, but the most personal parts of your life (your messages, your calls, your photos, your health) live on your devices, and on an iPhone only Apple can open those doors. So whoever wins the agent race still has to come through Apple. That's why I think Apple is winning the AI race without even racing it.
+Every frontier lab is racing for the same thing: to be the assistant you talk to first every morning. They're burning hundreds of billions of dollars to trade a lead that changes hands every few weeks. Apple isn't running that race. They're building the track. Agents can do a lot from the cloud, but the most personal parts of your life (your messages, your calls, your photos, your health) live on your devices, and on an iPhone only Apple can open those doors. So whoever wins the agent race still has to come through Cupertino. That's why I think Apple is winning the AI race without even racing it.
 
 ---
 
 ## They refuse to even name it
 
-For the last 2.5 years, Apple's been mostly silent when it comes to AI. That made people think they were just sleeping on it, and led everyone to two explanations for that: they either don't have a model and accepted they've lost the AI race; or they truly believe their AI features don't need to be good.
+For the last 2.5 years, Apple's been mostly silent when it comes to AI. That made people think they were just sleeping on it, and led everyone to two explanations: they either don't have a model and accepted they've lost the AI race; or they truly believe their AI features don't need to be good.
 
-I'm sticking with the latter, but not exactly that. To me, it's not that Apple believes their AI features don't have to be good. They believe the hardware needs to be good.
+I'm sticking with the latter, but not exactly that. To me, it's not that they believe their AI features don't have to be good. They believe the hardware needs to be good.
 The extraordinary AI features will only come true if the hardware can support it.
 
 Because of that, they've been quietly sticking to their craft: making hardware. At WWDC 2025, while Google's I/O had been AI, AI and more AI, Apple [barely talked about it](https://www.npr.org/2025/06/09/nx-s1-5422237/as-apples-annual-developer-conference-starts-many-watching-for-promises-made-on-ai). The new Siri got a sentence saying it "needed more time", and the rest of the show was about design.
 That's not sleeping on something. That's strategy.
 
-But let me be honest with you: even though I said before that I don't stick with the "Apple don't have a model and just accepted it", I do actually believe that.
+But let me be honest with you: even though I said before that I don't stick with the "they don't have a model and just accepted it", I do actually believe that.
 
 ## Components are just components
 
@@ -39,13 +39,13 @@ Apple is not an AI lab, they're not building frontier LLMs. That's not a guess, 
 
 That is so true that they've [partnered with Google to bring Gemini to Siri](https://gulfnews.com/technology/media/google-will-power-apples-next-siri-with-gemini-ai-in-multiyear-deal-1.500406234) and enhance its capabilities as an AI assistant. A multi-year deal, reportedly [around $1 billion a year](https://9to5mac.com/2025/11/05/google-gemini-1-billion-deal-apple-siri/).
 
-I think they did that not only to calm down investors complaining of Apple having no AI to offer while the rest of the world is selling AI; but to prove their own hypothesis.
+I think they did that not only to calm down investors complaining that the company had no AI to offer while the rest of the world is selling AI; but to prove their own hypothesis.
 
 See, when they partner up with Google to put a bit of AI into the iPhone, one might think they're accepting a defeat. I think they're saying "hey, lend us a hand and help us see what your model is capable of doing in our phone".
 
-Of course neither Google nor any other company Apple chose to partner up with would refuse that. It's not any phone, it's the iPhone. To be able to advertise your AI as "the AI that powers the iPhone's assistant" speaks for itself.
+Of course no partner would refuse that, Google or anyone else. It's not any phone, it's the iPhone. To be able to advertise your AI as "the AI that powers the iPhone's assistant" speaks for itself.
 
-Still, Google just won a supplier contract. Samsung makes screens for the iPhone. Samsung is one of Apple's biggest competitors in phones. Still, no one says Samsung won the phone race because they make the screens.
+Still, Google just won a supplier contract. Samsung makes screens for the iPhone, and it's also one of Apple's biggest rivals in phones. No one says the Koreans won the phone race because they make the screens.
 
 No one's saying Google is winning the AI race because of Siri either.
 
@@ -53,7 +53,7 @@ No one's saying Google is winning the AI race because of Siri either.
 
 If models can't decide this race, something else will (hardware). Every time an AI model improves, the iPhone becomes more useful (and the MacBook, or any other product they sell might also).
 
-Apple doesn't spend a dime for that. They just build what people use, and they keep crafting it for people to stick with it. This is what I think will enable them to not race for AI and still benefit the most off it.
+They don't spend a dime for that. They just build what people use, and they keep crafting it for people to stick with it. This is what I think will enable them to not race for AI and still benefit the most off it.
 
 ## Everyone else is racing the same race
 
@@ -65,43 +65,47 @@ Five companies, five always-on assistants, in less than five months.
 
 Each one is good at something. Grok Bot is strong at heavy coding and computer work in the cloud, which makes sense, since it's built with Cursor, the coding company SpaceX agreed to buy in June. Gemini is strong at your day-to-day, because most of us already live inside Google's mail and calendar, or Apple's. OpenAI keeps pushing on how well its models use a computer and talk to you: [Skydive](https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/) lets ChatGPT operate your Mac in real time by voice, and [GPT-Live-1.2](https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android) can see, listen and speak at the same time.
 
-But zoom out and they are converging on the same product. An assistant that is always there, knows your stuff, and does things for you. What makes one better than the other is less and less the model, and more and more the harness around it: which apps it can reach, which computer it gets, how much it can see.
+But zoom out and they are converging on the same product. An assistant that is always there, knows your stuff, and does things for you. What makes one better than the other is less and less the model, and more and more everything around it: which apps it can reach, which computer it gets, how much it can see.
 
 I think that's the same plateau models are hitting. It's getting harder for a new model to be a real breakthrough, and it's getting harder for a new assistant to be one too. So the lead keeps changing hands every few weeks. Grok Bot takes a slice of the market, Muse takes another, Dots takes some back, Duet takes some more, and now Gemini comes back for it.
 
-And the bill for that race is huge. The four hyperscalers are on track to spend around [$700 billion on capex this year](https://www.fool.com/investing/2026/07/27/apple-is-barely-spending-on-ai-while-its-rivals-po/), most of it on AI. Labs are now claiming their models proved Millennium Prize problems (OpenAI says it has a proof of the Birch and Swinnerton-Dyer conjecture, which is [not verified yet](https://en.wikipedia.org/wiki/Millennium_Prize_Problems)). For OpenAI and Anthropic this race is the whole company. They have to keep winning it, because that's what they promised investors: models good enough to change economies, jobs and markets.
+And the bill for that race is huge. The four hyperscalers are on track to spend around [$700 billion on capex this year](https://www.fool.com/investing/2026/07/27/apple-is-barely-spending-on-ai-while-its-rivals-po/), most of it on AI. For OpenAI and Anthropic, this race is the whole company. They promised investors models good enough to change economies, jobs and markets, and they have to keep proving it.
 
-Google and SpaceXAI can afford it, because they have other ways of making money. They're not just playing, they're making good stuff. But they're still racing.
+That's why they keep pointing their models at the most famous open problems in math, physics and computer science. This year, both labs went after [the same Erdős problem](https://the-decoder.com/claude-mythos-reportedly-solves-openais-landmark-erdos-problem-with-a-cute-simple-proof/) within days of each other. OpenAI has made claims about Navier–Stokes and other [Millennium Prize problems](https://en.wikipedia.org/wiki/Millennium_Prize_Problems) that nobody has verified yet. Someone will go after P vs NP next. Whether any human can read, check or reproduce those proofs almost doesn't matter. They're a showcase. They say: look how smart our model is, now buy it.
 
-Apple's capital spending is a small fraction of that, and [barely any of it goes to AI](https://www.fool.com/investing/2026/07/27/apple-is-barely-spending-on-ai-while-its-rivals-po/).
+I think fear works the same way. The people who run these labs signed a statement putting AI next to pandemics and nuclear war as an [extinction risk](https://www.safe.ai/work/statement-on-ai-risk), and Anthropic's CEO warned it could [wipe out half of all entry-level white-collar jobs](https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic). Maybe they mean every word. But a product that scary is also a product that powerful, and that sells too.
+
+Google and SpaceXAI can afford the race, because they have other ways of making money. They're not just playing, they're making good stuff. But they're still racing.
+
+Apple's capital spending is a small fraction of all that, and [barely any of it goes to AI](https://www.fool.com/investing/2026/07/27/apple-is-barely-spending-on-ai-while-its-rivals-po/).
 
 ## Apple is building the track
 
 Here's the dot I didn't connect before.
 
-All of these assistants want to be the first thing you go to every day. But to do anything in your day, they need a device. They need your phone, your laptop, your earbuds, your watch. They need the hardware that's in your pocket. And for a huge share of the people these labs want most, that's an iPhone.
+All of these assistants want to be the first thing you go to every day. But to do anything in your day, they need a device. Your phone, your laptop, your earbuds, your watch. And for a huge share of the people these labs want most, that's an iPhone.
 
-Wait, you might say. These agents run in the cloud. Grok Bot gets its own cloud computer. Dots gets its own browser. Through connectors (most of them [MCP servers](https://claude.com/docs/connectors/overview) under each vendor's own name), they already read your Gmail, move cards on your Linear board and post in your Slack, without ever touching your phone. Why would they need Apple at all?
+Wait, you might say. These agents live in the cloud. They already read your email, check your calendar and update your work tools without ever touching your phone. Why would they need Apple at all?
 
-Because the cloud only reaches what has an API. Your Gmail has one. Linear has one. Your iMessages don't. Your phone calls don't. Your photos, your health data, your notifications, your location, the camera and the microphone that are with you all day: all of that lives on the device, behind the operating system.
+Because from the cloud, an agent can only reach the services that open a door to it, like Gmail, Slack or the tools you use at work. Your texts, your calls, your photos, your health data, your location, the camera and the microphone you carry all day: those live on your phone. And on an iPhone, only one company decides who gets in.
 
-You can see that line in Grok Bot itself. On the Mac, it can now [read and send Messages, and use Mail, Notes, Calendar and Contacts](https://9to5mac.com/2026/11/12/grok-bot-for-mac-adds-integration-with-apple-mail-messages-notes-and-more/). On the iPhone, the same agent [can't touch iMessage](https://www.iphoneincanada.ca/2026/10/23/grok-bot-phone-apps-ios-android/). Same model, same company. The only difference is what Apple's operating system lets it do. That's also why OpenAI's Skydive, which drives your actual computer, launched on the Mac.
+You can see it in Grok Bot. On a Mac, it can now [read and send your messages](https://9to5mac.com/2026/11/12/grok-bot-for-mac-adds-integration-with-apple-mail-messages-notes-and-more/) and use your mail, notes and calendar. On an iPhone, the same assistant [can't touch your texts](https://www.iphoneincanada.ca/2026/10/23/grok-bot-phone-apps-ios-android/). Same AI, same company. The only difference is what the device allows. That's also why OpenAI's Skydive, which drives your computer for you, launched on the Mac.
 
-Calls are the same story. iOS has no public API that lets an app answer, or even listen to, a normal cellular call ([Apple's developer forums are blunt about it](https://developer.apple.com/forums/thread/848873)). Google's Gemini agent can call a restaurant for you from Google's side, but no agent can pick up the call that's ringing on your iPhone. Even the side button is closed: Apple only let people [swap Siri for another assistant there in Japan](https://www.macrumors.com/2025/11/17/ios-26-2-iphone-users-eu-siri-replacement/).
+Phone calls are the same story. No outside app can [answer a regular call](https://developer.apple.com/forums/thread/848873) on your iPhone. Gemini can call a restaurant for you from Google's side, but no assistant can pick up the call that's ringing in your pocket. Even putting another assistant in Siri's place, on the iPhone's side button, is only allowed [in Japan](https://www.macrumors.com/2025/11/17/ios-26-2-iphone-users-eu-siri-replacement/).
 
-So the cloud gives agents reach into your services. The device gives them reach into your life. The first part, every lab can build on its own. The second part, on an iPhone, only Apple can open.
+So the cloud gives agents reach into your services. The device gives them reach into your life. Every lab can build the first part on its own. The second part, on an iPhone, only Apple can open.
 
-That's the track. Not where the agents compute, but what they're allowed to touch. And every lab wants the same thing from Apple: more of it.
+That's the track. Not where the agents think, but what they're allowed to touch. And every lab wants the same thing from Cupertino: more of it.
 
-So Apple doesn't need to win the agent race. Apple needs every agent to want the iPhone, and to work best on it.
+So the company doesn't need to win the agent race. It needs every agent to want the iPhone, and to work best on it.
 
-And that's what they're saying now, out loud. In a recent interview, Apple's new CEO John Ternus said Apple wants its devices to be [the best hardware for all AI tools](https://www.techbuzz.ai/articles/apple-ceo-ternus-defends-ai-strategy-i-use-it-many-times-daily), including competitors' tools. Not "the best AI". The best hardware for AI.
+And that's what they're saying now, out loud. In a recent interview, new CEO John Ternus said he wants their devices to be [the best hardware for all AI tools](https://www.techbuzz.ai/articles/apple-ceo-ternus-defends-ai-strategy-i-use-it-many-times-daily), including competitors' tools. Not "the best AI". The best hardware for AI.
 
-The plumbing is being laid too. Apple started laying [MCP groundwork into App Intents](https://9to5mac.com/2025/09/22/macos-tahoe-26-1-beta-1-mcp-integration/) back in the iOS 26.1 betas, so outside AI agents could call into apps. Bloomberg reported that Apple has been testing [Extensions](https://www.notebookcheck.net/Siri-to-become-the-most-flexible-AI-chatbot-with-Gemini-and-Claude-support.1259978.0.html) in iOS 27, where you could pick Claude or Gemini to power Siri, Writing Tools and the rest of Apple Intelligence.
+The doors are slowly opening, too. They've been [quietly preparing](https://9to5mac.com/2025/09/22/macos-tahoe-26-1-beta-1-mcp-integration/) iPhones and Macs to let outside AI work inside your apps, and Bloomberg reported they've been [testing a way](https://www.notebookcheck.net/Siri-to-become-the-most-flexible-AI-chatbot-with-Gemini-and-Claude-support.1259978.0.html) to let you pick Claude or Gemini to power Siri.
 
 I wouldn't be surprised if the next step is an actual agent kit for iOS and macOS. Something that says: "you have your favorite agent? Great. Plug it in, give it real control of your iPhone, your Mac, your iPad, your Watch, and let it get things done for you". That part is a guess. But it's where all of this is pointing.
 
-Does that mean Apple stopped caring about Siri? No. Ternus has reportedly [pushed his software team to speed up](https://www.theapplepost.com/2026/11/08/74000/apple-ceo-pushes-software-chief-to-speed-up-ai-plans-amid-fears-of-falling-behind/) the AI roadmap. But I don't think Apple is trying to turn Siri into a Muse or a Grok Bot. If they are, they're late, and they'll keep being late. I think Siri is becoming the front door, and Apple doesn't care whose agent walks through it.
+Does that mean they stopped caring about Siri? No. Ternus has reportedly [pushed his software team to speed up](https://www.theapplepost.com/2026/11/08/74000/apple-ceo-pushes-software-chief-to-speed-up-ai-plans-amid-fears-of-falling-behind/) the AI roadmap. But I don't think they're trying to turn Siri into a Muse or a Grok Bot. If they are, they're late, and they'll keep being late. I think Siri is becoming the front door, and Apple doesn't care whose agent walks through it.
 
 They don't care which agent you choose. They care which phone you choose. Mac over a Windows laptop. iPhone over an Android. iPad over a Galaxy Tab. AirPods over whatever else.
 
@@ -111,43 +115,55 @@ That's why it's so cheap for them. They're not fighting for something they might
 
 That also gives Apple something the labs don't have: room to make mistakes.
 
-Look at the iPhone Duo, Apple's first foldable. It shipped in October, a few weeks after Tim Cook handed the company to Ternus, but it's the last product of Cook's Apple. Reviews were [mostly good](https://www.engadget.com/2292333/apple-iphone-duo-review/), but even AppleInsider, after a month with it, said ["Apple got it wrong"](https://appleinsider.com/articles/26/12/04/iphone-duo-one-month-review-apple-got-it-wrong). I'm with the second group. For me it's a first attempt, it's heavy, it's $1,999, and I don't think it beats the Galaxy Fold.
+Look at the iPhone Duo, the company's first foldable. It shipped in October, a few weeks after Tim Cook handed the company to Ternus, but it's the last product of Cook's era. Reviews were [mostly good](https://www.engadget.com/2292333/apple-iphone-duo-review/), but even AppleInsider, after a month with it, said ["Apple got it wrong"](https://appleinsider.com/articles/26/12/04/iphone-duo-one-month-review-apple-got-it-wrong). I'm with the second group. For me it's a first attempt, it's heavy, it's $1,999, and I don't think it beats the Galaxy Fold.
 
-But that doesn't hurt Apple much. A lab that ships a worse model than its rival loses its customers the next week. Apple can ship an imperfect foldable and still be fine, because they're not trying to stay ahead of anyone every other month. They're not spending their whole company on a race that looks more and more like a bubble.
+But that doesn't hurt them much. A lab that ships a worse model than its rival loses its customers the next week. A hardware company can ship an imperfect foldable and still be fine, because it isn't trying to stay ahead of anyone every other month. It isn't spending its whole existence on a race that looks more and more like a bubble.
 
-And once agents can actually use their devices, every new device becomes an experiment. Maybe Gemini is great at using the Duo but not the regular iPhone. Maybe Claude is great on the iPhone but not on the iPad. Apple gets to watch which agent works best on which device, and build the next device around that. Call it the Pareto line of assistant-to-hardware: the set of devices where agents can do the most, with the least friction for you. I don't think anyone is measuring that yet. I think Apple is the company best placed to.
+And once agents can actually use these devices, every new device becomes an experiment. Maybe Gemini is great at using the Duo but not the regular iPhone. Maybe Claude is great on the iPhone but not on the iPad. Apple gets to watch which agent works best on which device, and build the next device around that. Call it the Pareto line of assistant-to-hardware: the set of devices where agents can do the most, with the least friction for you. I don't think anyone is measuring that yet. I think they're the company best placed to.
 
 ## But what if AI companies entered the device fight?
 
-Apple could measure that threat with a single question: "Can one of these companies build hardware good enough to pull people off of the iPhone?".
+Now, what if that actually happened? What if all these companies decided to make their own phone, their own watch, their own earbuds, or even their own Alexa?
 
-I think OpenAI will try to pick that fight. Not with a phone to compete directly with the iPhone. Not a laptop to compete with the MacBook.
+Apple could measure that threat with a single question: "Can any of them build hardware good enough to pull people off of the iPhone?". And they'd probably see it coming long before it arrived. They make the devices hundreds of millions of people already carry every day. One shot from a company that has never shipped a phone isn't enough to knock that over, and it leaves them plenty of time to react, or even to get there first.
+
+I think OpenAI will be the one to try. Not with a phone to compete directly with the iPhone. Not a laptop to compete with the MacBook.
 
 In May 2025, OpenAI [bought io](https://en.wikipedia.org/wiki/Io_%28company%29), Jony Ive's hardware startup. Ive is the designer behind Apple's most famous devices: iMac, iPod, iPhone, iPad, Apple Watch... Know what else? The AirPods.
 
 For a while, the rumors said OpenAI's first device would be earbuds, an AirPods competitor. The latest reporting says it's a [screenless speaker](https://techcrunch.com/2026/07/14/openais-first-hardware-device-is-reportedly-a-screenless-speaker-that-can-move/), a companion that lives in your home, which sounds a lot like they're hunting for Amazon's Alexa. And it has reportedly [slipped to 2027](https://techweez.com/2026/12/15/openai-first-hardware-screenless-ai-speaker/).
 
-But will that be enough to make people switch from their AirPods, iPhones and Alexas? I don't think so.
+Would OpenAI pull ChatGPT off of the iPhone to push people onto its own device? Only if it had something truly exclusive and truly better. It doesn't. And no one bets everything on hardware they've never shipped.
 
-## History repeats itself
+So will that speaker be enough to make people switch from their AirPods, iPhones and Alexas? I don't think so.
 
-In the 1990s, Sega and Nintendo fought a video game console war, just like OpenAI vs. Anthropic and every other company selling AI.
+## Where the labs are going
+
+So if Apple is building the track, where is everyone else running?
+
+Meta is going after your social life. They own Facebook, Instagram, WhatsApp and Threads, so Muse lives where your friends already are, [right inside your Instagram DMs](https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/). They also make their own models, and the recent ones are close to the frontier, but not on it. I still don't see how any of that wins them anything.
+
+SpaceXAI wants the best assistant, period. Grok Bot is the one trying hardest to be the agent that does all of your work for you.
+
+OpenAI wants your computer and your hardware. Skydive, the voice models, the speaker with Ive: everything points to an AI that uses devices for you. At the same time, they need GPT to outperform and outsell Claude. I don't think it does, and I don't think it will. ChatGPT still has the most users, but among companies paying for AI models, Claude leads by a wide margin ([about 55% to 31% of the spending](https://finance.yahoo.com/technology/ai/articles/menlo-ventures-2026-state-enterprise-140000395.html), according to Menlo Ventures, which is an Anthropic investor). OpenAI is aiming at both targets, and I don't see it winning either.
+
+Anthropic is in the models race, and they seem to be winning it. Duet is a good product, but it doesn't look like their target. Their whole bet is that if powerful AI is coming anyway, it's better to have a safety-focused lab at the frontier than to leave it to others ([their own words](https://www.anthropic.com/news/core-views-on-ai-safety)). They want the generational leap. I wouldn't be surprised if they got it. I also wouldn't be surprised if they didn't.
+
+And Google is playing the "Google is Google" game. They own the data. They have the world mapped, literally, with Maps and Earth, and almost every search on the internet goes through them. Add Gmail, Calendar, Drive, and Android, which runs on most phones on the planet. Turning Gemini into one of the most capable agents out there is the most natural move they could make.
+
+## History teaches those who watch it
+
+In the 1990s, Sega and Nintendo fought a video game console war, just like OpenAI, Anthropic and every other company selling AI today.
 
 They traded leads because neither could hold one. By the end of the decade, the lead had changed hands more times than anyone could count. Just like every new AI model release.
 
-Neither of them won that decade. Sony entered the game with the PlayStation and outsold them both. But the PlayStation was indeed a generational leap. No one in AI seems to be getting to hold such a leap.
+Neither of them won. Sony walked in with the PlayStation and outsold them both. It wasn't just a better console. It was a generational leap, and it was exclusive: if you wanted what it offered, you had to buy a PlayStation. A few years later, Sega [discontinued the Dreamcast](https://en.wikipedia.org/wiki/Dreamcast) and left the console business for good.
 
-Not only that. The PlayStation was exclusive. You had to buy a PlayStation to get what it offered. Does that mean OpenAI would be willing to pull ChatGPT off of the iPhone? Well, only if they had a product like Sony had the PlayStation.
+History is showing these labs what could happen to them. Trading leads every few weeks doesn't win a war. But none of them can afford to slow down. For some, the race is their entire existence. For others, it's FOMO: no one wants to be the one who sat this one out.
 
-And they currently don't. So they wouldn't bet everything on hardware they've never shipped.
+Apple is sitting where Sony sat. Their leap just won't be a model or an assistant. It'll be the hardware. And hardware, like the PlayStation, is exclusive by nature: you can use ChatGPT, Claude or Gemini anywhere, but only one company makes the iPhone.
 
-## Anthropic?
-
-Anthropic is going the other way around. I don't think they're entering any fight other than the one they're already locked in: the models fight.
-
-Claude is the product they need. Their goal is to make Claude the best model out there. Their whole bet is that if powerful AI is coming anyway, it's better to have a safety-focused lab at the frontier than to leave the frontier to others ([their own words](https://www.anthropic.com/news/core-views-on-ai-safety)). Even Duet, their always-on assistant, is a model bet: it lives in your apps, not in a device of their own.
-
-I think they are going for that generational leap with Claude, for sure. And I wouldn't be surprised if they actually achieved it. I also wouldn't be surprised if they didn't.
+If any lab gets a generational leap on the model side, my bet is on Anthropic. But I wouldn't be surprised if no one did.
 
 ## The endgame
 
@@ -155,10 +171,10 @@ Apple isn't safe though. If the models are good enough, then AI turns into a com
 
 But I wouldn't say they're being threatened. I don't think they are. If this AI race were to be put into a cause and effect way, I'd say Apple is always the consequence. Every lab that wins a round makes an agent that wants into the iPhone.
 
-They have been silently holding the endgame. They silently held their positions while everyone was too busy looking at NVIDIA and these frontier labs.
+They have been silently holding the endgame. They held their positions while everyone was too busy looking at NVIDIA and these frontier labs.
 
-Tim Cook chose not to make Apple an AI-driven company. They were never anything other than a hardware company.
+Tim Cook chose not to make Apple an AI-driven company. It was never anything other than a hardware company.
 
-And when he realized he made the right choice, he stepped away, and on September 1st a [hardware engineer took his chair](https://www.aljazeera.com/economy/2026/9/1/john-ternus-succeeds-tim-cook-as-apple-ceo-after-15-years). John Ternus ran Apple's hardware engineering before becoming CEO. That's not a coincidence. That's a direction.
+And when he realized he made the right choice, he stepped away, and on September 1st a [hardware engineer took his chair](https://www.aljazeera.com/economy/2026/9/1/john-ternus-succeeds-tim-cook-as-apple-ceo-after-15-years). John Ternus ran the company's hardware engineering before becoming CEO. That's not a coincidence. That's a direction.
 
-So, what is Apple doing? They're letting everyone else race, and building the track they all have to run on. I think Apple is winning the race. Without even racing it.
+So, what is Apple doing? They're letting everyone else race, and building the track they all have to run on. I think they're winning the race. Without even racing it.
