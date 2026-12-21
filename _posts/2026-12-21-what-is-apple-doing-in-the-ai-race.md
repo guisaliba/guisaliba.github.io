@@ -10,8 +10,10 @@ description: "Apple chose not to race for AI. I think they're winning it anyway,
 cover_image: /assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg
 image:
   path: /assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg
-  alt: "Six colored streaks race along dark lanes while a white circle watches from outside the track."
+  alt: "A pile of shiny red apples filling the whole frame."
 ---
+
+<!-- Cover photo from Unsplash: https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6 -->
 
 ![Cover art]({{ "/assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg" | relative_url }})
 

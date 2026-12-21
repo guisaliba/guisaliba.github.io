@@ -10,8 +10,10 @@ description: "A Apple escolheu não correr pela IA. Acho que ela está ganhando 
 cover_image: /assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg
 image:
   path: /assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg
-  alt: "Seis rastros coloridos correm em pistas escuras enquanto um círculo branco observa de fora."
+  alt: "Uma pilha de maçãs vermelhas e brilhantes ocupando todo o quadro."
 ---
+
+<!-- Foto de capa do Unsplash: https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6 -->
 
 ![Arte de capa]({{ "/assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg" | relative_url }})
 
