@@ -4,7 +4,7 @@ date: 2026-12-21
 lang: en
 translation_key: what-is-apple-doing-in-the-ai-race
 permalink: /blog/2026/12/21/what-is-apple-doing-in-the-ai-race/
-reading_time: 11
+reading_time: 12
 tags: [AI, economy]
 description: "Apple chose not to race for AI. I think they're winning it anyway, by building the track every agent has to run on."
 cover_image: /assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg
@@ -17,7 +17,7 @@ image:
 
 ## TL;DR
 
-Every frontier lab is racing for the same thing: to be the assistant you talk to first every morning. They're burning hundreds of billions of dollars to trade a lead that changes hands every few weeks. Apple isn't running that race. They're building the track. If every agent ends up needing a phone, a laptop and a pair of earbuds to do anything useful, then whoever wins the agent race still has to run it on Apple's hardware. That's why I think Apple is winning the AI race without even racing it.
+Every frontier lab is racing for the same thing: to be the assistant you talk to first every morning. They're burning hundreds of billions of dollars to trade a lead that changes hands every few weeks. Apple isn't running that race. They're building the track. Agents can do a lot from the cloud, but the most personal parts of your life (your messages, your calls, your photos, your health) live on your devices, and on an iPhone only Apple can open those doors. So whoever wins the agent race still has to come through Apple. That's why I think Apple is winning the AI race without even racing it.
 
 ---
 
@@ -81,9 +81,19 @@ Here's the dot I didn't connect before.
 
 All of these assistants want to be the first thing you go to every day. But to do anything in your day, they need a device. They need your phone, your laptop, your earbuds, your watch. They need the hardware that's in your pocket. And for a huge share of the people these labs want most, that's an iPhone.
 
-You can already see it. Grok Bot ships on iPhone. OpenAI's newest computer-use product, Skydive, launched on the Mac first. The agents that are fighting each other are all running on Apple's hardware.
+Wait, you might say. These agents run in the cloud. Grok Bot gets its own cloud computer. Dots gets its own browser. Through connectors (most of them [MCP servers](https://claude.com/docs/connectors/overview) under each vendor's own name), they already read your Gmail, move cards on your Linear board and post in your Slack, without ever touching your phone. Why would they need Apple at all?
 
-So Apple doesn't need to win the agent race. Apple needs every agent to run best on an iPhone and a Mac.
+Because the cloud only reaches what has an API. Your Gmail has one. Linear has one. Your iMessages don't. Your phone calls don't. Your photos, your health data, your notifications, your location, the camera and the microphone that are with you all day: all of that lives on the device, behind the operating system.
+
+You can see that line in Grok Bot itself. On the Mac, it can now [read and send Messages, and use Mail, Notes, Calendar and Contacts](https://9to5mac.com/2026/11/12/grok-bot-for-mac-adds-integration-with-apple-mail-messages-notes-and-more/). On the iPhone, the same agent [can't touch iMessage](https://www.iphoneincanada.ca/2026/10/23/grok-bot-phone-apps-ios-android/). Same model, same company. The only difference is what Apple's operating system lets it do. That's also why OpenAI's Skydive, which drives your actual computer, launched on the Mac.
+
+Calls are the same story. iOS has no public API that lets an app answer, or even listen to, a normal cellular call ([Apple's developer forums are blunt about it](https://developer.apple.com/forums/thread/848873)). Google's Gemini agent can call a restaurant for you from Google's side, but no agent can pick up the call that's ringing on your iPhone. Even the side button is closed: Apple only let people [swap Siri for another assistant there in Japan](https://www.macrumors.com/2025/11/17/ios-26-2-iphone-users-eu-siri-replacement/).
+
+So the cloud gives agents reach into your services. The device gives them reach into your life. The first part, every lab can build on its own. The second part, on an iPhone, only Apple can open.
+
+That's the track. Not where the agents compute, but what they're allowed to touch. And every lab wants the same thing from Apple: more of it.
+
+So Apple doesn't need to win the agent race. Apple needs every agent to want the iPhone, and to work best on it.
 
 And that's what they're saying now, out loud. In a recent interview, Apple's new CEO John Ternus said Apple wants its devices to be [the best hardware for all AI tools](https://www.techbuzz.ai/articles/apple-ceo-ternus-defends-ai-strategy-i-use-it-many-times-daily), including competitors' tools. Not "the best AI". The best hardware for AI.
 

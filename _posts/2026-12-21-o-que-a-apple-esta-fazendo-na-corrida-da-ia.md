@@ -4,7 +4,7 @@ date: 2026-12-21
 lang: pt-BR
 translation_key: what-is-apple-doing-in-the-ai-race
 permalink: /pt-br/blog/2026/12/21/o-que-a-apple-esta-fazendo-na-corrida-da-ia/
-reading_time: 11
+reading_time: 12
 tags: [AI, economy]
 description: "A Apple escolheu não correr pela IA. Acho que ela está ganhando mesmo assim, construindo a pista onde todo agente precisa correr."
 cover_image: /assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg
@@ -17,7 +17,7 @@ image:
 
 ## TL;DR
 
-Todo laboratório de fronteira está correndo pela mesma coisa: ser o assistente com quem você fala primeiro todas as manhãs. Eles estão queimando centenas de bilhões de dólares para disputar uma liderança que troca de mãos a cada poucas semanas. A Apple não está nessa corrida. Ela está construindo a pista. Se todo agente vai precisar de um celular, de um notebook e de um fone para fazer qualquer coisa útil, então quem ganhar a corrida dos agentes ainda vai ter que correr no hardware da Apple. É por isso que eu acho que a Apple está ganhando a corrida da IA sem nem correr.
+Todo laboratório de fronteira está correndo pela mesma coisa: ser o assistente com quem você fala primeiro todas as manhãs. Eles estão queimando centenas de bilhões de dólares para disputar uma liderança que troca de mãos a cada poucas semanas. A Apple não está nessa corrida. Ela está construindo a pista. Os agentes conseguem fazer muita coisa a partir da nuvem, mas as partes mais pessoais da sua vida (suas mensagens, suas ligações, suas fotos, sua saúde) vivem nos seus aparelhos, e num iPhone só a Apple pode abrir essas portas. Então quem ganhar a corrida dos agentes ainda vai ter que passar pela Apple. É por isso que eu acho que a Apple está ganhando a corrida da IA sem nem correr.
 
 ---
 
@@ -81,9 +81,19 @@ Aqui está o ponto que eu não tinha ligado antes.
 
 Todos esses assistentes querem ser a primeira coisa que você procura todo dia. Mas para fazer qualquer coisa no seu dia, eles precisam de um aparelho. Eles precisam do seu celular, do seu notebook, dos seus fones, do seu relógio. Eles precisam do hardware que está no seu bolso. E para uma parte enorme das pessoas que esses laboratórios mais querem, esse hardware é um iPhone.
 
-Dá para ver isso já. O Grok Bot roda no iPhone. O produto mais novo de uso de computador da OpenAI, o Skydive, saiu primeiro no Mac. Os agentes que estão brigando entre si estão todos rodando no hardware da Apple.
+Mas espera, você pode dizer. Esses agentes rodam na nuvem. O Grok Bot ganha o próprio computador na nuvem. O Dots ganha o próprio navegador. Por meio de conectores (a maioria deles [servidores MCP](https://claude.com/docs/connectors/overview) com o nome que cada empresa escolheu), eles já leem o seu Gmail, movem cards no seu quadro do Linear e postam no seu Slack, sem nunca encostar no seu celular. Por que eles precisariam da Apple?
 
-Então a Apple não precisa ganhar a corrida dos agentes. A Apple precisa que todo agente rode melhor num iPhone e num Mac.
+Porque a nuvem só alcança o que tem uma API. O seu Gmail tem. O Linear tem. As suas iMessages não têm. As suas ligações não têm. As suas fotos, os seus dados de saúde, as suas notificações, a sua localização, a câmera e o microfone que estão com você o dia inteiro: tudo isso vive no aparelho, atrás do sistema operacional.
+
+Dá para ver essa linha no próprio Grok Bot. No Mac, ele agora consegue [ler e enviar mensagens no Mensagens, e usar o Mail, as Notas, o Calendário e os Contatos](https://9to5mac.com/2026/11/12/grok-bot-for-mac-adds-integration-with-apple-mail-messages-notes-and-more/). No iPhone, o mesmo agente [não consegue tocar no iMessage](https://www.iphoneincanada.ca/2026/10/23/grok-bot-phone-apps-ios-android/). Mesmo modelo, mesma empresa. A única diferença é o que o sistema operacional da Apple deixa ele fazer. É também por isso que o Skydive da OpenAI, que comanda o seu computador de verdade, saiu no Mac.
+
+Com as ligações é a mesma história. O iOS não tem nenhuma API pública que deixe um app atender, ou mesmo ouvir, uma ligação de celular comum ([os fóruns de desenvolvedores da Apple são diretos sobre isso](https://developer.apple.com/forums/thread/848873)). O agente do Gemini consegue ligar para um restaurante por você a partir do lado do Google, mas nenhum agente consegue atender a ligação que está tocando no seu iPhone. Até o botão lateral é fechado: a Apple só deixou trocar a Siri por outro assistente ali [no Japão](https://www.macrumors.com/2025/11/17/ios-26-2-iphone-users-eu-siri-replacement/).
+
+Então a nuvem dá aos agentes alcance aos seus serviços. O aparelho dá a eles alcance à sua vida. A primeira parte, todo laboratório consegue construir sozinho. A segunda, num iPhone, só a Apple pode abrir.
+
+Essa é a pista. Não onde os agentes processam, mas o que eles têm permissão de tocar. E todo laboratório quer a mesma coisa da Apple: mais disso.
+
+Então a Apple não precisa ganhar a corrida dos agentes. A Apple precisa que todo agente queira o iPhone, e funcione melhor nele.
 
 E é isso que ela está dizendo agora, em voz alta. Numa entrevista recente, o novo CEO da Apple, John Ternus, disse que a Apple quer que seus aparelhos sejam [o melhor hardware para todas as ferramentas de IA](https://www.techbuzz.ai/articles/apple-ceo-ternus-defends-ai-strategy-i-use-it-many-times-daily), inclusive as dos concorrentes. Não "a melhor IA". O melhor hardware para IA.
 
