@@ -17,7 +17,7 @@ image:
 
 ## TL;DR
 
-Toda empresa apostando em IA está disputando uma coisa: ter o assistente com quem você fala primeiro todas as manhãs. Eles estão queimando centenas de bilhões de dólares para disputar uma liderança que troca de mãos a cada poucas semanas. A Apple não está nessa corrida, ela tá construindo a pista. Agentes conseguem fazer muita coisa a partir da nuvem, mas as partes mais pessoais da sua vida (suas mensagens, suas ligações, suas fotos, sua saúde) vivem nos seus aparelhos, e num iPhone só a Apple pode abrir essas portas. Então quem ganhar a corrida dos agentes ainda vai ter que passar por Cupertino. É por isso que eu acho que ela vai vencer a corrida da IA, sem nem correr.
+Toda empresa apostando em IA está disputando uma coisa: ter o assistente com quem você fala primeiro todas as manhãs. Elas estão queimando centenas de bilhões de dólares para disputar uma liderança que troca de mãos a cada poucas semanas. A Apple não está nessa corrida, ela tá construindo a pista. Agentes conseguem fazer muita coisa a partir da nuvem, mas as partes mais pessoais da sua vida (suas mensagens, suas ligações, suas fotos, sua saúde) vivem nos seus aparelhos, e num iPhone só a Apple pode abrir essas portas. Então quem ganhar a corrida dos agentes ainda vai ter que passar por Cupertino. É por isso que eu acho que ela vai vencer a corrida da IA, sem nem correr.
 
 ---
 
@@ -47,7 +47,7 @@ Claro que nenhum parceiro recusaria isso, fosse o Google ou qualquer outro. Não
 
 Ainda assim, o Google só ganhou um contrato de fornecedor. Tem um caso parecido: a Samsung é quem faz as telas para o iPhone e, ao mesmo tempo, é uma das maiores concorrentes da Apple em celulares. Ninguém diz que os coreanos ganharam a corrida dos celulares só porque fabricam as telas do iPhone, diz?
 
-Da mesma forma, você não vai ouvir ninguém falar que o Google está ganhando a corrida da IA porque são o motor da Siri.
+Da mesma forma, você não vai ouvir ninguém falar que o Google está ganhando a corrida da IA porque é o motor da Siri.
 
 "Quando todas as peças são boas o suficiente, uma peça é só uma peça. Componentes não são donos dos clientes. O aparelho é."
 
@@ -67,7 +67,7 @@ Cada um é bom em alguma coisa. O Grok Bot é forte em trabalho pesado de progra
 
 Mas olhando de longe, todos estão convergindo para o mesmo produto. Um assistente que está sempre ali, conhece as suas coisas e faz coisas por você. O que torna um melhor que o outro é cada vez menos o modelo, e cada vez mais tudo o que está em volta dele: a quais apps ele chega, que computador ele ganha, o quanto consegue ver.
 
-Acho que é o mesmo platô que os modelos de IA estão alcançando. Está ficando cada vez mais difícil um modelo de IA novo ser um salto de tecnologia de verdade, e está ficando mais difícil um desses assistentes novos serem também. Então a liderança troca de mãos a cada poucas semanas. O Grok Bot pega uma fatia do mercado, o Muse pega outra, o Dots pega um pouco de volta, o Duet pega mais um pouco, e agora o Gemini volta atrás dela.
+Acho que é o mesmo platô que os modelos de IA estão alcançando. Está ficando cada vez mais difícil um modelo de IA novo ser um salto de tecnologia de verdade, e está ficando mais difícil um desses assistentes novos ser também. Então a liderança troca de mãos a cada poucas semanas. O Grok Bot pega uma fatia do mercado, o Muse pega outra, o Dots pega um pouco de volta, o Duet pega mais um pouco, e agora o Gemini volta atrás dela.
 
 E a conta dessa corrida é enorme. Os quatro maiores hyperscalers estão a caminho de gastar cerca de [US$ 700 bilhões em capex este ano](https://www.fool.com/investing/2026/07/27/apple-is-barely-spending-on-ai-while-its-rivals-po/), a maior parte em IA. Para a OpenAI e a Anthropic, essa corrida é a empresa inteira. Elas prometeram aos investidores modelos bons o suficiente para mudar o mundo: economias, empregos, política e mercados. E precisam continuar provando isso, sem uma opção de parar ou desacelerar, porque nenhuma delas quer estar atrás da outra.
 
@@ -119,9 +119,9 @@ Isso também dá à Apple uma coisa que os laboratórios não têm: espaço para
 
 Olha o iPhone Duo, o primeiro dobrável da empresa. Ele saiu em outubro, poucas semanas depois de Tim Cook passar o comando para Ternus, mas é o último produto da era Cook. As análises foram [em sua maioria boas](https://www.engadget.com/2292333/apple-iphone-duo-review/), mas até o AppleInsider, depois de um mês com ele, disse que ["a Apple errou"](https://appleinsider.com/articles/26/12/04/iphone-duo-one-month-review-apple-got-it-wrong). Eu fico com a segunda opinião, inclusive. Para mim é uma primeira tentativa, é pesado, custa US$ 1.999, e não acho que ele supera o Galaxy Fold em nada.
 
-Mas isso não machuca muito. Um laboratório IA que lança um modelo pior que o do rival perde muitos clientes para a concorrência na semana seguinte. Uma fabricante de hardware pode lançar um dobrável imperfeito e ficar bem, porque não está tentando ficar na frente de ninguém a cada dois meses. Não está apostando a própria existência numa corrida que parece cada vez mais uma bolha.
+Mas isso não machuca muito. Um laboratório de IA que lança um modelo pior que o do rival perde muitos clientes para a concorrência na semana seguinte. Uma fabricante de hardware pode lançar um dobrável imperfeito e ficar bem, porque não está tentando ficar na frente de ninguém a cada dois meses. Não está apostando a própria existência numa corrida que parece cada vez mais uma bolha.
 
-E quando os agentes conseguirem usar de verdade esses aparelhos, cada aparelho novo vira um experimento. Talvez o Gemini seja ótimo usando o Duo, mas não o iPhone comum. Talvez o Claude seja ótimo no iPhone, mas não no iPad. A Apple consegue observar qual agente funciona melhor em qual aparelho, e construir o próximo e as próximas atualizações, em volta disso. Chame de "fronteira de Pareto de assistente-hardware": o conjunto de aparelhos em que os agentes conseguem fazer o máximo, com o mínimo de atrito para você. Não acho que alguém esteja medindo isso e nem existe esse termo entre aspas ainda. E acho que ninguém está mais bem posicionado que a Apple para começar a medir.
+E quando os agentes conseguirem usar de verdade esses aparelhos, cada aparelho novo vira um experimento. Talvez o Gemini seja ótimo usando o Duo, mas não o iPhone comum. Talvez o Claude seja ótimo no iPhone, mas não no iPad. A Apple consegue observar qual agente funciona melhor em qual aparelho, e construir o próximo e as próximas atualizações em volta disso. Chame de "fronteira de Pareto de assistente-hardware": o conjunto de aparelhos em que os agentes conseguem fazer o máximo, com o mínimo de atrito para você. Não acho que alguém esteja medindo isso e nem existe esse termo entre aspas ainda. E acho que ninguém está mais bem posicionado que a Apple para começar a medir.
 
 ## Mas e se as empresas de IA entrassem na briga dos aparelhos?
 
@@ -135,7 +135,7 @@ Em maio de 2025, a OpenAI [comprou a io](https://en.wikipedia.org/wiki/Io_%28com
 
 Por um tempo, os rumores diziam que o primeiro aparelho da OpenAI seria um fone, um concorrente dos AirPods. As reportagens mais recentes dizem que é uma [caixa de som sem tela](https://techcrunch.com/2026/07/14/openais-first-hardware-device-is-reportedly-a-screenless-speaker-that-can-move/), uma companhia que vive na sua casa, o que soa muito como uma caçada à Alexa da Amazon. E ela teria [ficado para 2027](https://techweez.com/2026/12/15/openai-first-hardware-screenless-ai-speaker/).
 
-E mais importante que isso, é saber se a OpenAI tiraria o ChatGPT do iPhone para empurrar as pessoas para o próprio aparelho. Eu acredito que só se esse aparelho tivesse algo realmente exclusivo e realmente melhor. Não acho que tenha a ponto de removerem o ChatGPT de todo iPhone. E ninguém aposta tudo num hardware que nunca lançou, e nem sabe como fazer ainda.
+E mais importante que isso é saber se a OpenAI tiraria o ChatGPT do iPhone para empurrar as pessoas para o próprio aparelho. Eu acredito que só se esse aparelho tivesse algo realmente exclusivo e realmente melhor. Não acho que tenha a ponto de removerem o ChatGPT de todo iPhone. E ninguém aposta tudo num hardware que nunca lançou, e nem sabe como fazer ainda.
 
 Então essa caixa de som vai ser suficiente para fazer as pessoas trocarem seus AirPods, iPhones e Alexas? Acho que não.
 
@@ -149,11 +149,11 @@ A SpaceXAI quer o melhor assistente, e ponto. O Grok Bot é quem está tentando 
 
 A OpenAI quer o seu computador e o seu hardware. O Skydive, os modelos de voz, a caixa de som com Ive: tudo aponta para uma IA que usa os aparelhos por você. Ao mesmo tempo, ela precisa que o GPT supere o Claude em desempenho e em vendas. Não acho que supere, e não acho que vá superar. O ChatGPT ainda tem mais usuários, mas entre as empresas que pagam por modelos de IA, o Claude lidera com folga ([cerca de 55% contra 31% dos gastos](https://finance.yahoo.com/technology/ai/articles/menlo-ventures-2026-state-enterprise-140000395.html), segundo a Menlo Ventures, que é investidora da Anthropic). A OpenAI mira nos dois alvos (assistentes e modelos) e não vejo ela ganhando em nenhum.
 
-A Anthropic está mesmo na corrida dos modelos, e parece estar ganhando. O Duet, o assistente deles, é um bom produto mas não parece ser o objetivo. A aposta inteira é que, se a IA super poderosa vai chegar de qualquer jeito, é melhor ter um laboratório focado em segurança na fronteira do que deixar a fronteira para os outros ([nas palavras da própria Anthropix](https://www.anthropic.com/news/core-views-on-ai-safety)). Ela quer dar o salto geracional, e eu não me surpreenderia se conseguisse. Também não me surpreenderia se não conseguisse.
+A Anthropic está mesmo na corrida dos modelos, e parece estar ganhando. O Duet, o assistente deles, é um bom produto mas não parece ser o objetivo. A aposta inteira é que, se a IA super poderosa vai chegar de qualquer jeito, é melhor ter um laboratório focado em segurança na fronteira do que deixar a fronteira para os outros ([nas palavras da própria Anthropic](https://www.anthropic.com/news/core-views-on-ai-safety)). Ela quer dar o salto geracional, e eu não me surpreenderia se conseguisse. Também não me surpreenderia se não conseguisse.
 
 E o Google está jogando o jogo do "Google é Google". Ele é dono dos dados. Tem o mundo mapeado, literalmente, com o Maps e o Earth, e quase toda busca na internet passa por ele. Some a isso o Gmail, a Agenda, o Drive e o Android, que roda na maioria dos celulares do planeta. Transformar o Gemini num dos agentes mais capazes que existem é o movimento mais natural que ele poderia fazer.
 
-Inclusive acredito que vão ter que decidir se fazem o Gemini ser muito capaz em todo e qualquer telefone Android, deixando a Apple e o iOS de fora disso ou se preferem fazer as duas coisas e continuarem sendo "a IA que empodera a Siri" ou "o principal assistente do iPhone". E convenhamos, não há nem dúvida de qual escolha fazer.
+Inclusive acredito que vão ter que decidir se fazem o Gemini ser muito capaz em todo e qualquer telefone Android, deixando a Apple e o iOS de fora disso, ou se preferem fazer as duas coisas e continuarem sendo "a IA que empodera a Siri" ou "o principal assistente do iPhone". E convenhamos, não há nem dúvida de qual escolha fazer.
 
 ## A história ensina a quem a observa
 
@@ -171,9 +171,9 @@ Se algum laboratório trouxer uma revolução do lado dos modelos de IA, a minha
 
 ## O fim de jogo
 
-Mas a Apple não está imune. Se os modelos forem bons o suficiente, a IA vira um componente. Componentes passam por quem é dono do cliente. Ela não é intocável, entende? Se alguém lançar esse salto de geracional e de alguma forma fizer dele um exclusivo, o jogo muda. Não enxergo hoje como isso aconteceria, mas ninguém da época enxergava a Sony ganhando a guerra dos videogames.
+Mas a Apple não está imune. Se os modelos forem bons o suficiente, a IA vira um componente. Componentes passam por quem é dono do cliente. Ela não é intocável, entende? Se alguém lançar esse salto geracional e de alguma forma fizer dele um exclusivo, o jogo muda. Não enxergo hoje como isso aconteceria, mas ninguém da época enxergava a Sony ganhando a guerra dos videogames.
 
-Mesmo com esse possível perigo, eu não diria que a maçã está sendo ameaçada. Se essa corrida da IA fosse colocada em termos de causa e efeito, eu diria que a gigante de Cupertino é sempre a consequência. Todo laboratório que ganha uma rodada e pega a liderança, acaba criando um agente que quer entrar no iPhone.
+Mesmo com esse possível perigo, eu não diria que a maçã está sendo ameaçada. Se essa corrida da IA fosse colocada em termos de causa e efeito, eu diria que a gigante de Cupertino é sempre a consequência. Todo laboratório que ganha uma rodada e pega a liderança acaba criando um agente que quer entrar no iPhone.
 
 Ela vem segurando o fim de jogo em silêncio. Segurou suas posições enquanto todo mundo estava ocupado demais olhando para a NVIDIA e para esses laboratórios de fronteira.
 
@@ -183,4 +183,4 @@ E quando percebeu que tinha feito a escolha certa, ele saiu, e no dia 1º de set
 
 Então, o que a Apple está fazendo? Está deixando todo mundo correr, e construindo a pista onde todos eles precisam correr.
 
-É assim que acho que ela vai, e já está ganhando a corrida. Sem sequer correr.
+É assim que acho que ela vai ganhar e já está ganhando a corrida. Sem sequer correr.
