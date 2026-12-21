@@ -141,6 +141,20 @@ E mais importante que isso é saber se a OpenAI tiraria o ChatGPT do iPhone para
 
 Então essa caixa de som vai ser suficiente para fazer as pessoas trocarem seus AirPods, iPhones e Alexas? Acho que não.
 
+## A história ensina a quem a observa
+
+Nos anos 1990, Sega e Nintendo travaram uma guerra de consoles, assim como a OpenAI, a Anthropic e todas as outras empresas vendendo IA hoje.
+
+Elas trocavam de liderança porque nenhuma conseguia segurá-la. No fim da década, a liderança tinha trocado de mãos mais vezes do que dava para contar. Assim como a cada novo modelo de IA lançado hoje em dia.
+
+Nenhuma das duas ganhou. A Sony entrou com o PlayStation e vendeu mais que as duas. Não era só um console melhor. Era um salto de geração, e era exclusivo: se você queria o que ele oferecia, tinha que comprar um PlayStation. Poucos anos depois, a Sega [descontinuou o Dreamcast](https://en.wikipedia.org/wiki/Dreamcast) e saiu do mercado de consoles de vez.
+
+A história está mostrando a esses laboratórios o que pode acontecer com eles. Trocar de liderança a cada poucas semanas não ganha guerra nenhuma. Mas nenhum deles pode se dar ao luxo de tirar o pé. Para alguns, a corrida é a própria existência. Para outros, é FOMO: ninguém quer ser quem ficou de fora dessa.
+
+A Apple está sentada onde a Sony estava. Só que o salto dela não vai ser um modelo ou um assistente. Vai ser o hardware. E hardware, como o PlayStation, é exclusivo por natureza: você usa o ChatGPT, o Claude ou o Gemini em qualquer lugar, mas só uma empresa faz o iPhone.
+
+Se algum laboratório trouxer uma revolução do lado dos modelos de IA, a minha aposta é na Anthropic. Inclusive pra mim, se não forem eles, não vai ser ninguém: nesse caso nunca haverá uma superinteligência artificial.
+
 ## Para onde está indo todo mundo?
 
 Então, se a Apple está construindo a pista, para onde está correndo todo o resto?
@@ -156,20 +170,6 @@ A Anthropic está mesmo na corrida dos modelos, e parece estar ganhando. O Duet,
 E o Google está jogando o jogo do "Google é Google". Ele é dono dos dados. Tem o mundo mapeado, literalmente, com o Maps e o Earth, e quase toda busca na internet passa por ele. Some a isso o Gmail, a Agenda, o Drive e o Android, que roda na maioria dos celulares do planeta. Transformar o Gemini num dos agentes mais capazes que existem é o movimento mais natural que ele poderia fazer.
 
 Inclusive acredito que vão ter que decidir se fazem o Gemini ser muito capaz em todo e qualquer telefone Android, deixando a Apple e o iOS de fora disso, ou se preferem fazer as duas coisas e continuarem sendo "a IA que empodera a Siri" ou "o principal assistente do iPhone". E convenhamos, não há nem dúvida de qual escolha fazer.
-
-## A história ensina a quem a observa
-
-Nos anos 1990, Sega e Nintendo travaram uma guerra de consoles, assim como a OpenAI, a Anthropic e todas as outras empresas vendendo IA hoje.
-
-Elas trocavam de liderança porque nenhuma conseguia segurá-la. No fim da década, a liderança tinha trocado de mãos mais vezes do que dava para contar. Assim como a cada novo modelo de IA lançado hoje em dia.
-
-Nenhuma das duas ganhou. A Sony entrou com o PlayStation e vendeu mais que as duas. Não era só um console melhor. Era um salto de geração, e era exclusivo: se você queria o que ele oferecia, tinha que comprar um PlayStation. Poucos anos depois, a Sega [descontinuou o Dreamcast](https://en.wikipedia.org/wiki/Dreamcast) e saiu do mercado de consoles de vez.
-
-A história está mostrando a esses laboratórios o que pode acontecer com eles. Trocar de liderança a cada poucas semanas não ganha guerra nenhuma. Mas nenhum deles pode se dar ao luxo de tirar o pé. Para alguns, a corrida é a própria existência. Para outros, é FOMO: ninguém quer ser quem ficou de fora dessa.
-
-A Apple está sentada onde a Sony estava. Só que o salto dela não vai ser um modelo ou um assistente. Vai ser o hardware. E hardware, como o PlayStation, é exclusivo por natureza: você usa o ChatGPT, o Claude ou o Gemini em qualquer lugar, mas só uma empresa faz o iPhone.
-
-Se algum laboratório trouxer uma revolução do lado dos modelos de IA, a minha aposta é na Anthropic. Inclusive pra mim, se não forem eles, não vai ser ninguém: nesse caso nunca haverá uma superinteligência artificial.
 
 ## O fim de jogo
 

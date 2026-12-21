@@ -141,6 +141,20 @@ And more important than that is whether OpenAI would pull ChatGPT off of the iPh
 
 So will that speaker be enough to make people switch from their AirPods, iPhones and Alexas? I don't think so.
 
+## History teaches those who watch it
+
+In the 1990s, Sega and Nintendo fought a video game console war, just like OpenAI, Anthropic and every other company selling AI today.
+
+They traded leads because neither could hold one. By the end of the decade, the lead had changed hands more times than anyone could count. Just like every new AI model release nowadays.
+
+Neither of them won. Sony walked in with the PlayStation and outsold them both. It wasn't just a better console. It was a generational leap, and it was exclusive: if you wanted what it offered, you had to buy a PlayStation. A few years later, Sega [discontinued the Dreamcast](https://en.wikipedia.org/wiki/Dreamcast) and left the console business for good.
+
+History is showing these labs what could happen to them. Trading leads every few weeks doesn't win a war. But none of them can afford to slow down. For some, the race is their entire existence. For others, it's FOMO: no one wants to be the one who sat this one out.
+
+Apple is sitting where Sony sat. Their leap just won't be a model or an assistant. It'll be the hardware. And hardware, like the PlayStation, is exclusive by nature: you can use ChatGPT, Claude or Gemini anywhere, but only one company makes the iPhone.
+
+If any lab brings a revolution on the AI model side, my bet is on Anthropic. In fact, to me, if it isn't them, it won't be anyone: in that case, there will never be an artificial superintelligence.
+
 ## Where is everyone going?
 
 So if Apple is building the track, where is everyone else running?
@@ -156,20 +170,6 @@ Anthropic really is in the models race, and they seem to be winning it. Duet, th
 And Google is playing the "Google is Google" game. They own the data. They have the world mapped, literally, with Maps and Earth, and almost every search on the internet goes through them. Add Gmail, Calendar, Drive, and Android, which runs on most phones on the planet. Turning Gemini into one of the most capable agents out there is the most natural move they could make.
 
 I actually believe they'll have to decide whether to make Gemini extremely capable on every single Android phone, leaving Apple and iOS out of it, or to do both and keep being "the AI that powers Siri" or "the iPhone's main assistant". And let's be honest, there's no doubt about which choice to make.
-
-## History teaches those who watch it
-
-In the 1990s, Sega and Nintendo fought a video game console war, just like OpenAI, Anthropic and every other company selling AI today.
-
-They traded leads because neither could hold one. By the end of the decade, the lead had changed hands more times than anyone could count. Just like every new AI model release nowadays.
-
-Neither of them won. Sony walked in with the PlayStation and outsold them both. It wasn't just a better console. It was a generational leap, and it was exclusive: if you wanted what it offered, you had to buy a PlayStation. A few years later, Sega [discontinued the Dreamcast](https://en.wikipedia.org/wiki/Dreamcast) and left the console business for good.
-
-History is showing these labs what could happen to them. Trading leads every few weeks doesn't win a war. But none of them can afford to slow down. For some, the race is their entire existence. For others, it's FOMO: no one wants to be the one who sat this one out.
-
-Apple is sitting where Sony sat. Their leap just won't be a model or an assistant. It'll be the hardware. And hardware, like the PlayStation, is exclusive by nature: you can use ChatGPT, Claude or Gemini anywhere, but only one company makes the iPhone.
-
-If any lab brings a revolution on the AI model side, my bet is on Anthropic. In fact, to me, if it isn't them, it won't be anyone: in that case, there will never be an artificial superintelligence.
 
 ## The endgame
 
