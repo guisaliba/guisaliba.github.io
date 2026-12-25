@@ -6,7 +6,7 @@ translation_key: what-is-apple-doing-in-the-ai-race
 permalink: /pt-br/blog/2026/12/21/o-que-a-apple-esta-fazendo-na-corrida-da-ia/
 reading_time: 16
 tags: [AI, economy]
-description: "A Apple escolheu não correr pela IA. Acho que ela está ganhando mesmo assim, construindo a pista onde todo agente precisa correr."
+description: "A Apple escolheu não correr pela IA. Acho que eles estão ganhando mesmo assim, construindo a pista onde todo agente precisa correr."
 cover_image: /assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg
 image:
   path: /assets/images/covers/what-is-apple-doing-in-the-ai-race.jpg
@@ -119,7 +119,7 @@ Ela não se importa com qual agente você escolhe. Se importa com qual aparelho 
 
 Isso também dá à Apple uma coisa que os laboratórios não têm: espaço para errar.
 
-Olha o iPhone Duo, o primeiro dobrável da empresa. Ele saiu em outubro, poucas semanas depois de Tim Cook passar o comando para Ternus, mas é o último produto da era Cook. As análises foram [em sua maioria boas](https://www.engadget.com/2292333/apple-iphone-duo-review/), mas até o AppleInsider, depois de um mês com ele, disse que ["a Apple errou"](https://appleinsider.com/articles/26/12/04/iphone-duo-one-month-review-apple-got-it-wrong). Eu fico com a segunda opinião, inclusive. Para mim é uma primeira tentativa de dobrável. Ele é pesado, custa mais de R$ 15.000,00 e não acho que supera o Galaxy Fold em absolutamente nada.
+Olha o iPhone Duo, o primeiro dobrável da empresa. Ele saiu em outubro, poucas semanas depois de Tim Cook passar o comando para Ternus, mas é o último produto da era Cook. As análises foram [em sua maioria boas](https://www.engadget.com/2292333/apple-iphone-duo-review/), mas até o AppleInsider, depois de um mês com ele, disse que ["a Apple errou"](https://appleinsider.com/articles/26/12/04/iphone-duo-one-month-review-apple-got-it-wrong). Eu fico com a segunda opinião, inclusive. Para mim é uma primeira tentativa de dobrável. Ele é pesado, custa a partir de R$ 21.999 e não acho que supera o Galaxy Fold em absolutamente nada.
 
 Mas isso não machuca muito. Um laboratório de IA que lança um modelo pior que o do rival perde muitos clientes para a concorrência na semana seguinte. Uma fabricante de hardware pode lançar um dobrável imperfeito e ficar bem, porque não está tentando ficar na frente de ninguém a cada dois meses. Não está apostando a própria existência numa corrida que parece cada vez mais uma bolha.
 
