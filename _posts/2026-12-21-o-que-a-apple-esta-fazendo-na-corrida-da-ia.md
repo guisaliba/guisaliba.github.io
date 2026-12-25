@@ -19,7 +19,7 @@ image:
 
 ## TL;DR
 
-Toda empresa apostando em IA está disputando a mesma coisa: ter o assistente com quem você fala primeiro todas as manhãs. Estão queimando centenas de bilhões de dólares para disputar uma liderança que troca de mãos a cada poucas semanas. Eu não acho que a Apple não está nessa corrida, na verdade acho ela tá construindo a pista. Agentes conseguem fazer muita coisa a partir da nuvem, mas as partes mais pessoais da sua vida (suas mensagens, suas ligações, suas fotos, sua saúde) vivem nos seus aparelhos, e num iPhone só a Apple pode abrir essas portas. Então quem ganhar a corrida dos agentes ainda vai ter que passar por Cupertino. É por isso que eu acho que eles vão vencer a corrida da IA, sem nem correr por ela.
+Toda empresa apostando em IA está disputando a mesma coisa: ter o assistente com quem você fala primeiro todas as manhãs. Estão queimando centenas de bilhões de dólares para disputar uma liderança que troca de mãos a cada poucas semanas. Eu não acho que a Apple está nessa corrida, na verdade acho que ela tá construindo a pista. Agentes conseguem fazer muita coisa a partir da nuvem, mas as partes mais pessoais da sua vida (suas mensagens, suas ligações, suas fotos, sua saúde) vivem nos seus aparelhos, e num iPhone só a Apple pode abrir essas portas. Então quem ganhar a corrida dos agentes ainda vai ter que passar por Cupertino. É por isso que eu acho que eles vão vencer a corrida da IA, sem nem correr por ela.
 
 ---
 
@@ -27,15 +27,15 @@ Toda empresa apostando em IA está disputando a mesma coisa: ter o assistente co
 
 Nos últimos 2 anos e meio, a Apple ficou praticamente em silêncio quando o assunto é IA. Isso fez as pessoas acharem que ela estava simplesmente dormindo no ponto, e levou todo mundo a duas explicações: ou não tem um modelo de IA e aceitou que perdeu a corrida; ou realmente acredita que seus recursos de IA não precisam ser tão bons assim, e o mínimo basta.
 
-Eu fico com a segunda opção, mas também não  acho que é lá bem assim. Para mim, não é que ela acredite que seus recursos de IA não precisam ser muito bons, mas sim que o hardware precisa ser.
-Os recursos de IA extraordinários que esses laboratórios andam prometendo, só vão virar realidade se o hardware aguentar.
+Eu fico com a segunda opção, mas também não acho que é lá bem assim. Para mim, não é que ela acredite que seus recursos de IA não precisam ser muito bons, mas sim que o hardware precisa ser.
+Os recursos de IA extraordinários que esses laboratórios andam prometendo só vão virar realidade se o hardware aguentar.
 
 Por isso, tem se mantido quieta no que sabe fazer: hardware. Na WWDC 2025, enquanto o Google I/O tinha sido IA, IA e mais IA, a Apple [mal tocou no assunto](https://www.npr.org/2025/06/09/nx-s1-5422237/as-apples-annual-developer-conference-starts-many-watching-for-promises-made-on-ai). A nova Siri ganhou uma frase dizendo que "precisava de mais tempo", e o resto do evento foi sobre design.
 Isso não é dormir no ponto. Isso é estratégia.
 
-Mas sinceramente?  Mesmo tendo dito ali em cima que não fico com o “eles não têm um modelo de IA e simplesmente aceitaram”, na verdade acredito que tenha um pouco disso, sim.
+Mas sinceramente? Mesmo tendo dito ali em cima que não fico com o "eles não têm um modelo de IA e simplesmente aceitaram", na verdade acredito que tenha um pouco disso, sim.
 
-## Peças são apenas peças.
+## Peças são apenas peças
 
 A Apple não é um laboratório de IA, não está construindo LLMs de fronteira (isto é, modelos igual Claude, GPT, Gemini ou Grok). E isso não é um palpite, é a verdade.
 
@@ -43,11 +43,11 @@ A Apple não é um laboratório de IA, não está construindo LLMs de fronteira 
 
 Acredito que fizeram não só para acalmar investidores reclamando que a empresa não tinha IA para oferecer enquanto o resto do mundo vende IA e mais IA; mas para provarem o próprio ponto.
 
-Segue o raciocínio: quando a Apple se junta ao Google para colocar um pouco de IA no iPhone, alguém pode achar que estão aceitando a derrota. Eu acho que eles estão dizendo “ei, dá uma mãozinha aqui, e ajuda a gente a ver do que o seu modelo é capaz, no nosso celular”.
+Segue o raciocínio: quando a Apple se junta ao Google para colocar um pouco de IA no iPhone, alguém pode achar que estão aceitando a derrota. Eu acho que eles estão dizendo "ei, dá uma mãozinha aqui, e ajuda a gente a ver do que o seu modelo é capaz, no nosso celular".
 
-Claro que nenhuma empresa do mundo fazendo IA recusaria isso, fosse o Google ou qualquer outro. Não é qualquer celular, é o iPhone. Poder anunciar a sua IA como “a IA por trás da Siri do iPhone” já fala por si só.
+Claro que nenhuma empresa do mundo fazendo IA recusaria isso, fosse o Google ou qualquer outro. Não é qualquer celular, é o iPhone. Poder anunciar a sua IA como "a IA por trás da Siri do iPhone" já fala por si só.
 
-Ainda assim, o Google só ganhou um contrato de fornecedor, percebe? Um caso parecidíssimo é a Samsung, quem faz as telas para o iPhone e, ao mesmo tempo, é uma das maiores concorrentes da Apple em celulares. Ninguém diz que os coreanos ganharam ou estão ganhando a corrida dos celulares só porque fabricam as telas do iPhone, diz?
+Ainda assim, o Google só ganhou um contrato de fornecedor, percebe? Um caso parecidíssimo é a Samsung, que faz as telas para o iPhone e, ao mesmo tempo, é uma das maiores concorrentes da Apple em celulares. Ninguém diz que os coreanos ganharam ou estão ganhando a corrida dos celulares só porque fabricam as telas do iPhone, diz?
 
 Da mesma forma, você não vai ouvir ninguém falar que o Google está ganhando a corrida da IA porque é o motor da Siri.
 
@@ -55,7 +55,7 @@ Quando todas as peças são boas o suficiente, uma peça é só uma peça. Compo
 
 Se os modelos de IA não conseguem decidir essa corrida, outra coisa vai decidir: o hardware. Toda vez que um modelo de IA melhorar, o iPhone vai ficar mais útil, e o MacBook, ou qualquer outro produto da Apple, talvez também.
 
-E eles não gastam nem um centavo com isso. Só constróem o que as pessoas usam, e continuam lapidando para que as pessoas fiquem. É isso que eu acho que vai permitir que a maçã não fique brigando por IA e ainda seja quem mais se beneficia dessa corrida toda.
+E eles não gastam nem um centavo com isso. Só constroem o que as pessoas usam, e continuam lapidando para que as pessoas fiquem. É isso que eu acho que vai permitir que a maçã não fique brigando por IA e ainda seja quem mais se beneficia dessa corrida toda.
 
 ## A corrida do resto
 
@@ -75,7 +75,7 @@ E a conta dessa corrida é enorme. Os quatro maiores hyperscalers estão a camin
 
 É parecido com quando nem EUA nem URSS queriam ficar atrás um do outro, na corrida espacial durante a Guerra Fria. Ninguém tá disposto a pagar o preço de ver o inimigo ganhando.
 
-É por isso que essas duas gigantes recentemente andam apontando seus modelos para os problemas em aberto mais famosos da matemática, da física e da ciência da computação. Este ano, os dois laboratórios foram atrás [do mesmo problema de Erdős](https://the-decoder.com/claude-mythos-reportedly-solves-openais-landmark-erdos-problem-with-a-cute-simple-proof/) com apenas dias de diferença. A OpenAI já fez afirmações sobre Navier–Stokes e outros [problemas do Prêmio do Milênio](https://en.wikipedia.org/wiki/Millennium_Prize_Problems) que ninguém verificou ainda. Em breve, alguma delas vai atrás de P vs NP, pode anotar. Se algum ser humano consegue ler, conferir ou reproduzir essas provas quase não importa. Elas são vitrine. O objetivo aqui é falar pro mundo: olha como o nosso modelo é inteligente, gostou né, agora compra.
+É por isso que essas duas gigantes recentemente andam apontando seus modelos para os problemas em aberto mais famosos da matemática, da física e da ciência da computação. Este ano, os dois laboratórios foram atrás [do mesmo problema de Erdős](https://the-decoder.com/claude-mythos-reportedly-solves-openais-landmark-erdos-problem-with-a-cute-simple-proof/) com apenas dias de diferença. A OpenAI já fez afirmações sobre Navier–Stokes e outros [problemas do Prêmio do Milênio](https://en.wikipedia.org/wiki/Millennium_Prize_Problems) que ninguém verificou ainda. Em breve, alguma delas vai atrás de P vs NP, pode anotar. Se algum ser humano consegue ler, conferir ou reproduzir essas provas quase não importa. Elas são vitrine. O objetivo aqui é falar pro mundo: olha como o nosso modelo é inteligente, gostou, né, agora compra.
 
 Acho que o medo funciona do mesmo jeito. Quem comanda esses laboratórios assinou uma declaração colocando a IA ao lado de pandemias e da guerra nuclear como um [risco de extinção](https://www.safe.ai/work/statement-on-ai-risk), e o CEO da Anthropic alertou que ela pode [eliminar metade dos empregos de entrada em escritórios](https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic). Talvez eles acreditem em cada palavra. Mas um produto tão assustador também é um produto tão poderoso, e isso vende.
 
@@ -119,7 +119,7 @@ Ela não se importa com qual agente você escolhe. Se importa com qual aparelho 
 
 Isso também dá à Apple uma coisa que os laboratórios não têm: espaço para errar.
 
-Olha o iPhone Duo, o primeiro dobrável da empresa. Ele saiu em outubro, poucas semanas depois de Tim Cook passar o comando para Ternus, mas é o último produto da era Cook. As análises foram [em sua maioria boas](https://www.engadget.com/2292333/apple-iphone-duo-review/), mas até o AppleInsider, depois de um mês com ele, disse que ["a Apple errou"](https://appleinsider.com/articles/26/12/04/iphone-duo-one-month-review-apple-got-it-wrong). Eu fico com a segunda opinião, inclusive. Para mim é uma primeira tentativa de dobrável. Ele é pesado, custa mais de R$ 15.000,00 e não acho que upera o Galaxy Fold em absolutamente nada.
+Olha o iPhone Duo, o primeiro dobrável da empresa. Ele saiu em outubro, poucas semanas depois de Tim Cook passar o comando para Ternus, mas é o último produto da era Cook. As análises foram [em sua maioria boas](https://www.engadget.com/2292333/apple-iphone-duo-review/), mas até o AppleInsider, depois de um mês com ele, disse que ["a Apple errou"](https://appleinsider.com/articles/26/12/04/iphone-duo-one-month-review-apple-got-it-wrong). Eu fico com a segunda opinião, inclusive. Para mim é uma primeira tentativa de dobrável. Ele é pesado, custa mais de R$ 15.000,00 e não acho que supera o Galaxy Fold em absolutamente nada.
 
 Mas isso não machuca muito. Um laboratório de IA que lança um modelo pior que o do rival perde muitos clientes para a concorrência na semana seguinte. Uma fabricante de hardware pode lançar um dobrável imperfeito e ficar bem, porque não está tentando ficar na frente de ninguém a cada dois meses. Não está apostando a própria existência numa corrida que parece cada vez mais uma bolha.
 
