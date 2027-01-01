@@ -30,6 +30,7 @@ post:
   tags_label: Tags
   read: Read
   reading_time: min read
+  sections: In this post
 date:
   months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
 footer: Copyright &copy; 2026 Guilherme Saliba

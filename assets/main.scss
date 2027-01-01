@@ -805,6 +805,156 @@ blockquote {
 	text-align: right;
 }
 
+/* Reading aids: progress bar, side rail (wide screens), section list (others) */
+.post-content h2 {
+	scroll-margin-top: 48px;
+}
+
+.reading-progress {
+	position: fixed;
+	z-index: 2;
+	inset: 0 0 auto;
+	height: 2px;
+	background: var(--ink);
+	transform: scaleX(0);
+	transform-origin: 0 50%;
+	transition: transform 120ms linear;
+}
+
+.section-rail {
+	display: none;
+}
+
+.section-rail ol,
+.section-list ol {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.section-rail a,
+.section-list a {
+	color: var(--muted);
+	text-decoration: none;
+}
+
+.section-list {
+	max-width: 700px;
+	margin: -18px 0 38px;
+	color: var(--muted);
+	font-size: 0.88rem;
+}
+
+.section-list summary {
+	width: fit-content;
+	padding: 8px 0;
+	cursor: pointer;
+}
+
+.section-list a {
+	display: block;
+	padding: 7px 0 7px 14px;
+	border-left: 1px solid var(--line);
+	line-height: 1.45;
+}
+
+.section-list a:hover,
+.section-list summary:hover {
+	color: var(--ink);
+}
+
+@media (min-width: 1280px) {
+	.section-list {
+		display: none;
+	}
+
+	.section-rail:not([hidden]) {
+		position: fixed;
+		z-index: 1;
+		top: 50%;
+		right: 28px;
+		display: block;
+		transform: translateY(-50%);
+	}
+
+	.section-rail a {
+		position: relative;
+		display: block;
+		width: 44px;
+		height: 42px;
+		transition: height 320ms ease;
+	}
+
+	/* The line. It grows from the right edge. */
+	.section-rail a::after {
+		content: "";
+		position: absolute;
+		top: calc(50% - 1px);
+		right: 0;
+		width: 32px;
+		height: 2px;
+		background: var(--faint);
+		transform: scaleX(0.4);
+		transform-origin: 100% 50%;
+		transition:
+			transform 260ms ease,
+			background-color 260ms ease;
+	}
+
+	/* The label fills the margin between the text column and the line. */
+	.section-rail span {
+		position: absolute;
+		top: 50%;
+		right: 100%;
+		display: -webkit-box;
+		width: min(300px, calc(50vw - 406px));
+		overflow: hidden;
+		font-size: 0.78rem;
+		line-height: 1.35;
+		text-align: right;
+		transform: translateY(-50%);
+		transition:
+			opacity 260ms ease,
+			color 260ms ease;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 2;
+	}
+
+	.section-rail.is-compact a {
+		height: 24px;
+	}
+
+	.section-rail.is-compact span {
+		opacity: 0;
+		pointer-events: none;
+	}
+
+	.section-rail a:hover span,
+	.section-rail a:focus-visible span {
+		color: var(--ink);
+		opacity: 1;
+	}
+
+	.section-rail a:hover::after,
+	.section-rail a:focus-visible::after {
+		background: var(--ink);
+		transform: scaleX(0.7);
+	}
+
+	.section-rail a[aria-current]::after {
+		background: var(--ink);
+		transform: scaleX(1);
+	}
+}
+
+@media print {
+	.reading-progress,
+	.section-rail,
+	.section-list {
+		display: none !important;
+	}
+}
+
 /* Tag index and basic pages */
 .tag-index__filters {
 	display: flex;

@@ -15,6 +15,8 @@ layout: default
   {%- assign prior_post = post -%}
 {%- endfor -%}
 {%- if lang == "pt-BR" -%}{%- assign tags_url = "/pt-br/tags/" -%}{%- else -%}{%- assign tags_url = "/tags/" -%}{%- endif -%}
+<div class="reading-progress" aria-hidden="true"></div>
+<nav class="section-rail" aria-label="{{ strings.post.sections }}" hidden></nav>
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
   <header class="post-header">
     <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
@@ -35,6 +37,10 @@ layout: default
     </p>
   </header>
 
+  <details class="section-list" hidden>
+    <summary>{{ strings.post.sections }}</summary>
+  </details>
+
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>
@@ -54,3 +60,4 @@ layout: default
     </nav>
   {%- endif -%}
 </article>
+<script src="{{ '/assets/reading.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
