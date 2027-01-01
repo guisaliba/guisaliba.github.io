@@ -10,10 +10,10 @@ description: "Sete previsões para 2027 sobre desenvolvedores, FDEs, QA, produto
 cover_image: /assets/images/covers/what-2027-will-be-for-people-who-work-with-software.jpg
 image:
   path: /assets/images/covers/what-2027-will-be-for-people-who-work-with-software.jpg
-  alt: "Silhueta de uma pessoa em pé olhando para a Via Láctea num céu estrelado."
+  alt: "Via Láctea refletida num lago calmo à noite, entre florestas escuras."
 ---
 
-<!-- Foto de capa de Greg Rakozy no Unsplash: https://unsplash.com/photos/oMpAz-DN-9I -->
+<!-- Foto de capa de Jackson Hendry no Unsplash: https://unsplash.com/photos/eodA_8CTOFo -->
 
 ![Arte de capa]({{ "/assets/images/covers/what-2027-will-be-for-people-who-work-with-software.jpg" | relative_url }})
 
