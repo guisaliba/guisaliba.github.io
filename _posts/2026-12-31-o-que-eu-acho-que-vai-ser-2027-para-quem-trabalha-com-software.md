@@ -84,7 +84,7 @@ Em 2027 isso vai ficar mais comum e mais difícil. Acho que *software factory* (
 
 A maioria não está preparada. Numa [pesquisa com 377 profissionais](https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it) dos Estados Unidos e da Europa, patrocinada por uma empresa que vende revisão de código com IA, 82% disseram que a maior parte do código de IA ainda é revisada à mão. Só 26% têm muita confiança de que entendem esse código tão bem quanto o de uma pessoa. Ou seja, para mim, a maioria das pessoas está aprovando aquilo que nem entende.
 
-Isso tem nome. A pesquisadora Madeleine Clare Elish chama isso de [*moral crumple zone*](https://papers.ssrn.com/abstract=2757236): assim como a parte do carro que é feita para amassar, a pessoa absorve o impacto dda falha de um sistema automatizado, mesmo sem ter causado essa falha diretamente.
+Isso tem nome. A pesquisadora Madeleine Clare Elish chama isso de [*moral crumple zone*](https://papers.ssrn.com/abstract=2757236): assim como a parte do carro que é feita para amassar, a pessoa absorve o impacto da falha de um sistema automatizado, mesmo sem ter causado essa falha diretamente.
 
 E mais responsabilidade nem sempre vem com mais salário. Das minhas trocas de emprego este ano, uma aumentou o que eu ganhava. A outra não mudou nada, e eu só saí porque estava perto de um burnout.
 
