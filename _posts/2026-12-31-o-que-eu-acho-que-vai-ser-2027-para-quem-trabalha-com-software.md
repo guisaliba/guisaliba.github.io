@@ -5,7 +5,7 @@ lang: pt-BR
 translation_key: what-2027-will-be-for-people-who-work-with-software
 permalink: /pt-br/blog/2026/12/31/o-que-eu-acho-que-vai-ser-2027-para-quem-trabalha-com-software/
 reading_time: 15
-tags: [AI, economy]
+tags: [software, economy, AI]
 description: "Sete previsões para 2027 sobre desenvolvedores, FDEs, QA, produto e agilidade no Brasil, com os dados de 2026 que sustentam cada uma."
 cover_image: /assets/images/covers/what-2027-will-be-for-people-who-work-with-software.jpg
 image:
