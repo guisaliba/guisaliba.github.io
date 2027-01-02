@@ -707,12 +707,106 @@ img {
 	}
 }
 
+/* A wide window has the same ruler as the posts: at its right edge, always on the screen.
+   The newest post is at the top, as in the list, so a name stands at the last tick of its year or month. */
+@media (min-width: 1280px) {
+	.writing-timeline {
+		container-type: normal;
+		position: fixed;
+		z-index: 1;
+		inset: 0 0 0 auto;
+		height: fit-content;
+		margin: auto 0;
+	}
+
+	/* The date stands on the line of its tick, and the title below it. */
+	.writing-timeline__label {
+		position: absolute;
+		top: 0;
+		right: 100%;
+		grid-template-columns: auto;
+		gap: 0;
+		width: min(300px, calc(50vw - 478px));
+		height: auto;
+		text-align: right;
+		transform: translateY(calc(var(--y, 0px) - 0.75em));
+	}
+
+	.writing-timeline__label span {
+		-webkit-line-clamp: 3;
+	}
+
+	.writing-timeline__ticks {
+		--tick: min(7px, calc((100vh - 200px) / var(--count)));
+		width: 72px;
+		height: auto;
+		padding-block: 24px;
+		touch-action: none;
+	}
+
+	.writing-timeline__ticks,
+	.writing-timeline__ticks div {
+		flex-direction: column-reverse;
+	}
+
+	.writing-timeline__ticks span {
+		order: 1;
+		width: auto;
+		height: 0;
+		margin: 0 72px 0 -72px;
+		line-height: var(--tick);
+		text-align: right;
+		pointer-events: none;
+		transition: opacity 200ms ease;
+	}
+
+	.writing-timeline__ticks:has(.is-active) span {
+		opacity: 0;
+	}
+
+	.writing-timeline__year:first-child > span {
+		display: block;
+	}
+
+	/* The name of the year replaces the name of its last month. */
+	.writing-timeline__year:has(> span) > :last-child > span {
+		display: none;
+	}
+
+	.writing-timeline__ticks :is(a, i) {
+		width: auto;
+		height: var(--tick);
+	}
+
+	/* All marks have the same center, 44px from the edge of the window. */
+	.writing-timeline__ticks :is(a, i)::before {
+		width: var(--length);
+		height: var(--mark);
+		margin: calc((var(--tick) - var(--mark)) / 2) calc(28px - var(--length) / 2);
+	}
+
+	.writing-timeline__ticks :is(i:first-child, span + i)::before {
+		--length: 8px;
+		opacity: 0.18;
+	}
+
+	.writing-timeline__ticks i:last-child::before {
+		--length: 16px;
+		opacity: 0.4;
+	}
+
+	/* The posts on the screen stand out, like the thumb of a scrollbar. */
+	.writing-timeline__ticks .is-away:not(.is-active)::before {
+		opacity: 0.55;
+	}
+}
+
 .post-list > li {
 	transition: opacity 200ms ease;
 }
 
-/* The delay keeps the list still when the pointer only crosses the ruler. */
-.post-list:has(> .is-active) > li:not(.is-active) {
+/* The card stands out only if it is on the screen. The delay keeps the list still when the pointer only crosses the ruler. */
+.post-list:has(> .is-active:not(.is-away)) > li:not(.is-active) {
 	opacity: 0.3;
 	transition-delay: 120ms;
 }
