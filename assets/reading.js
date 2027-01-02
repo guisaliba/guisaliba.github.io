@@ -118,6 +118,9 @@
 
   // The tick at the pointer grows, and the label of its section moves next to it.
   let active = null;
+  let pressY = 0;
+  let dragging = false;
+  let dragged = false;
 
   function setActive(tick) {
     if (active) active.classList.remove('is-active');
@@ -128,14 +131,47 @@
     tick.parentElement.style.setProperty('--row', row);
   }
 
+  // While the reader drags, the page follows the active tick with a short delay.
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function follow(lastTime) {
+    requestAnimationFrame((time) => {
+      if (!dragging) return;
+      const distance = blocks.get(active).getBoundingClientRect().top - 48;
+      const ease = reducedMotion.matches ? 1 : 1 - Math.exp(Math.min(0, lastTime - time) / 70);
+      window.scrollBy({ top: distance * ease, behavior: 'instant' });
+      follow(time);
+    });
+  }
+
+  rail.addEventListener('pointerdown', (event) => {
+    pressY = event.clientY;
+    dragged = false;
+  });
   rail.addEventListener('pointermove', (event) => {
-    const { right } = rail.getBoundingClientRect();
-    const tick = document.elementFromPoint(right - 1, event.clientY)?.closest('.section-rail a, .section-rail i');
-    if (tick) setActive(tick);
+    const { top, right, bottom } = rail.getBoundingClientRect();
+    const y = Math.min(bottom - 1, Math.max(top + 1, event.clientY));
+    const tick = document.elementFromPoint(right - 1, y)?.closest('.section-rail a, .section-rail i');
+    if (!tick) return;
+    setActive(tick);
+    const pulled = event.buttons === 1 && Math.abs(event.clientY - pressY) > 4;
+    if (pulled && !dragging && rail.classList.contains('is-ruler')) {
+      dragging = dragged = true;
+      rail.setPointerCapture(event.pointerId);
+      follow(performance.now());
+    }
+  });
+  rail.addEventListener('lostpointercapture', (event) => {
+    // A touch also captures the tick itself. Only the capture by the rail is a drag.
+    if (event.target !== rail) return;
+    dragging = false;
+    blocks.get(active).scrollIntoView();
   });
   rail.addEventListener('pointerleave', () => setActive(null));
+  rail.addEventListener('dragstart', (event) => event.preventDefault());
   rail.addEventListener('click', (event) => {
-    if (event.target.matches('i')) blocks.get(event.target).scrollIntoView();
+    // The release after a drag is not a click. A click from the keyboard has no detail.
+    if (dragged && event.detail) event.preventDefault();
+    else if (event.target.matches('i')) blocks.get(event.target).scrollIntoView();
   });
 
   menu.addEventListener('click', () => menu.hidePopover());

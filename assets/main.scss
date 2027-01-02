@@ -978,6 +978,9 @@ blockquote {
 		height: fit-content;
 		margin: auto 0;
 		cursor: pointer;
+		touch-action: none;
+		-webkit-user-select: none;
+		user-select: none;
 	}
 
 	.section-rail li {
