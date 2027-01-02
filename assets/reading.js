@@ -116,6 +116,28 @@
     requestAnimationFrame(update);
   }
 
+  // The tick at the pointer grows, and the label of its section moves next to it.
+  let active = null;
+
+  function setActive(tick) {
+    if (active) active.classList.remove('is-active');
+    active = tick;
+    if (!tick) return;
+    tick.classList.add('is-active');
+    const row = [...tick.parentElement.children].indexOf(tick);
+    tick.parentElement.style.setProperty('--row', row);
+  }
+
+  rail.addEventListener('pointermove', (event) => {
+    const { right } = rail.getBoundingClientRect();
+    const tick = document.elementFromPoint(right - 1, event.clientY)?.closest('.section-rail a, .section-rail i');
+    if (tick) setActive(tick);
+  });
+  rail.addEventListener('pointerleave', () => setActive(null));
+  rail.addEventListener('click', (event) => {
+    if (event.target.matches('i')) blocks.get(event.target).scrollIntoView();
+  });
+
   menu.addEventListener('click', () => menu.hidePopover());
   window.addEventListener('scroll', queueUpdate, { passive: true });
   window.addEventListener('resize', queueUpdate);

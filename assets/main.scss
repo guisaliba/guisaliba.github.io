@@ -79,6 +79,7 @@
 	--intro-text: #343330;
 	--body-text: #2c2b28;
 	--hover: #000;
+	--accent: #d46f0a;
 	--code-paper: #22221f;
 	--code-ink: #f3f0e8;
 }
@@ -96,6 +97,7 @@
 	--intro-text: #dededb;
 	--body-text: #dededb;
 	--hover: #fff;
+	--accent: #f59e0b;
 	--code-paper: #242422;
 	--code-ink: #e8e8e6;
 }
@@ -806,7 +808,7 @@ blockquote {
 }
 
 /* Reading aids: progress bar, side rail (wide screens), section list and button (others) */
-.post-content h2 {
+.post-content > * {
 	scroll-margin-top: 48px;
 }
 
@@ -975,6 +977,7 @@ blockquote {
 		display: block;
 		height: fit-content;
 		margin: auto 0;
+		cursor: pointer;
 	}
 
 	.section-rail li {
@@ -1021,6 +1024,7 @@ blockquote {
 		transition:
 			width 240ms ease-out,
 			right 240ms ease-out,
+			background-color 240ms ease-out,
 			opacity 240ms ease-out;
 	}
 
@@ -1055,6 +1059,13 @@ blockquote {
 		height: var(--tick);
 	}
 
+	/* A section tick also catches the pointer on the ticks next to it. */
+	.section-rail.is-ruler a::after {
+		content: "";
+		position: absolute;
+		inset: calc(-1 * var(--tick)) 0;
+	}
+
 	.section-rail.is-ruler i {
 		visibility: visible;
 		opacity: 1;
@@ -1063,7 +1074,7 @@ blockquote {
 	.section-rail.is-ruler span {
 		color: transparent;
 		pointer-events: none;
-		transform: translateY(-50%);
+		transform: translateY(calc(-50% + var(--row, 0) * var(--tick)));
 	}
 
 	.section-rail a[aria-current]::before {
@@ -1071,15 +1082,24 @@ blockquote {
 		opacity: 1;
 	}
 
-	.section-rail a:hover::before,
+	/* Fast growth and slow return: the tick is never late, and a quick move leaves a short trail. */
+	.section-rail .is-active::before,
 	.section-rail a:focus-visible::before {
 		--length: 34px;
+		background: var(--accent);
 		opacity: 1;
+		transition-duration: 50ms;
 	}
 
-	.section-rail a:hover span,
+	.section-rail li:has(.is-active) span,
 	.section-rail a:focus-visible span {
 		color: var(--ink);
+		transition-duration: 120ms;
+	}
+
+	/* At the border of two sections, the old label goes at once. Two labels never mix. */
+	.section-rail.is-ruler:has(.is-active) li:not(:has(.is-active)) span {
+		transition: none;
 	}
 }
 
@@ -1090,7 +1110,7 @@ blockquote {
 		background: CanvasText;
 	}
 
-	.section-rail.is-ruler a:not(:hover, :focus-visible) span {
+	.section-rail.is-ruler li:not(:has(.is-active)) a:not(:focus-visible) span {
 		opacity: 0;
 	}
 }
