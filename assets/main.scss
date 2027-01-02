@@ -1108,7 +1108,7 @@ blockquote {
 
 @media (max-width: 600px) {
 	.shell {
-		width: min(100% - 28px, 780px);
+		width: min(100% - 48px, 780px);
 	}
 
 	.site-header {
@@ -1118,7 +1118,7 @@ blockquote {
 	.site-nav {
 		grid-template-columns: auto 1fr auto;
 		gap: 12px;
-		margin-inline: 14px;
+		margin-inline: 24px;
 	}
 
 	.site-links {
@@ -1159,6 +1159,15 @@ blockquote {
 
 	.introduction p {
 		font-size: 0.95rem;
+	}
+
+	/* In a narrow column, justified text gets wide gaps between the words. */
+	.introduction p,
+	.post-content p,
+	.post-content ul,
+	.post-content ol {
+		text-align: left;
+		hyphens: manual;
 	}
 
 	.writing-card {
@@ -1223,7 +1232,6 @@ blockquote {
 	.site-nav {
 		grid-template-columns: auto 1fr;
 		gap: 8px;
-		margin-inline: 10px;
 	}
 
 	.site-preferences {
