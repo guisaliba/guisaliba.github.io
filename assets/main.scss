@@ -1080,7 +1080,7 @@ blockquote {
 		transform: translateY(calc(-50% + var(--row, 0) * var(--tick)));
 	}
 
-	.section-rail a[aria-current]::before {
+	.section-rail [aria-current]::before {
 		--length: 24px;
 		opacity: 1;
 	}
