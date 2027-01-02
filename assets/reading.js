@@ -1,8 +1,11 @@
-// Section list and progress bar for posts. Built from the post's own <h2>s.
+// Section navigation and progress bar for posts. Built from the post's own <h2>s.
 (() => {
   const content = document.querySelector('.post-content');
   const rail = document.querySelector('.section-rail');
   const list = document.querySelector('.section-list');
+  const button = document.querySelector('.section-button');
+  const buttonLabel = button.querySelector('span');
+  const menu = document.querySelector('.section-menu');
   const bar = document.querySelector('.reading-progress');
   const sections = [...content.querySelectorAll('h2[id]')].filter((heading) => heading.id !== 'tldr');
   if (!sections.length) return;
@@ -25,9 +28,16 @@
     return links;
   }
 
-  const railLinks = buildLinks(rail);
+  const trackedLinks = [buildLinks(rail), buildLinks(menu)];
   buildLinks(list);
+  // Browsers without popover support keep only the list at the top.
+  if (!('popover' in menu)) {
+    button.remove();
+    menu.remove();
+  }
   let queued = false;
+  let lastY = window.scrollY;
+  let scrollingUp = false;
 
   function update() {
     queued = false;
@@ -46,10 +56,21 @@
     rail.classList.toggle('is-compact', reading);
     const passed = tops.filter((top) => top <= readingLine).length;
     const current = finished ? sections.length - 1 : passed - 1;
-    railLinks.forEach((link, index) => {
-      if (index === current) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
-    });
+    for (const links of trackedLinks) {
+      links.forEach((link, index) => {
+        if (index === current) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+
+    // The button covers text, so it shows only when the reader scrolls up.
+    const moved = window.scrollY - lastY;
+    if (Math.abs(moved) > 8) {
+      scrollingUp = moved < 0;
+      lastY = window.scrollY;
+    }
+    button.classList.toggle('is-visible', reading && !finished && scrollingUp);
+    if (reading) buttonLabel.textContent = sections[current].textContent;
   }
 
   function queueUpdate() {
@@ -58,6 +79,7 @@
     requestAnimationFrame(update);
   }
 
+  menu.addEventListener('click', () => menu.hidePopover());
   window.addEventListener('scroll', queueUpdate, { passive: true });
   window.addEventListener('resize', queueUpdate);
   // Late images and fonts, or an opened section list, move the headings.
