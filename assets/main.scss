@@ -686,6 +686,7 @@ img {
 .writing-timeline__ticks > .is-active::after {
 	content: "";
 	position: absolute;
+	z-index: 1;
 	inset: 0;
 }
 
