@@ -853,8 +853,7 @@ blockquote {
 	cursor: pointer;
 }
 
-.section-list a,
-.section-menu a {
+.section-list a {
 	display: block;
 	padding: 7px 0 7px 14px;
 	border-left: 1px solid var(--line);
@@ -954,11 +953,9 @@ blockquote {
 }
 
 .section-menu a {
-	padding-block: 12px;
-}
-
-.section-menu a[aria-current] {
-	border-left-color: var(--ink);
+	display: block;
+	padding: 12px 4px;
+	line-height: 1.45;
 }
 
 @media (min-width: 1280px) {
