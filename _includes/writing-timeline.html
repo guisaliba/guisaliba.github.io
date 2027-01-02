@@ -1,0 +1,38 @@
+{%- comment -%}
+  Timeline of the posts, from the month of the oldest post to the week of the newest post.
+  Each tick is a week: <a> has a post, <i> does not. A month has 4 ticks, and the last one goes to the end of the month.
+  The names of the months must fit on a phone, so a longer timeline names fewer months.
+{%- endcomment -%}
+{%- assign month_names = site.data.i18n[include.lang].date.months -%}
+{%- assign posts = include.posts | reverse -%}
+{%- assign first_year = posts.first.date | date: "%Y" -%}
+{%- assign years = posts.last.date | date: "%Y" | minus: first_year -%}
+{%- assign name_step = 1 -%}
+{%- if years > 0 -%}{%- assign name_step = 3 -%}{%- endif -%}
+{%- if years > 2 -%}{%- assign name_step = 12 -%}{%- endif -%}
+<div class="writing-timeline" aria-hidden="true">
+  <div class="writing-timeline__ticks">
+    {%- for post in posts -%}
+      {%- assign year_months = post.date | date: "%Y" | minus: first_year | times: 12 -%}
+      {%- assign post_week = post.date | date: "%-d" | minus: 1 | divided_by: 7 | at_most: 3 -%}
+      {%- assign post_tick = post.date | date: "%-m" | minus: 1 | plus: year_months | times: 4 | plus: post_week -%}
+      {%- if forloop.first -%}{%- assign next_tick = post_tick | minus: post_week -%}{%- endif -%}
+      {%- assign start = next_tick | at_most: post_tick -%}
+      {%- for tick in (start..post_tick) -%}
+        {%- assign week = tick | modulo: 4 -%}
+        {%- assign month = tick | divided_by: 4 | modulo: 12 -%}
+        {%- assign name_offset = month | modulo: name_step -%}
+        {%- capture content -%}
+          {%- if week == 0 and tick >= next_tick %} class="is-month"{% endif -%}
+          {%- if tick == post_tick %} href="{{ post.url | relative_url }}" tabindex="-1"{% endif -%}
+          >
+          {%- if week == 0 and tick >= next_tick and name_offset == 0 -%}
+            {%- if month == 0 -%}{{ tick | divided_by: 48 | plus: first_year }}{%- else -%}{{ month_names[month] }}{%- endif -%}
+          {%- endif -%}
+        {%- endcapture -%}
+        {%- if tick == post_tick -%}<a{{ content }}</a>{%- else -%}<i{{ content }}</i>{%- endif -%}
+      {%- endfor -%}
+      {%- assign next_tick = post_tick | plus: 1 -%}
+    {%- endfor -%}
+  </div>
+</div>

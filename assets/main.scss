@@ -586,6 +586,52 @@ img {
 	font-size: 0.88rem;
 }
 
+/* Timeline of the posts: a short tick for each week, a longer one for each new month, a dark one for each post. */
+.writing-timeline {
+	margin-bottom: 22px;
+}
+
+/* The ticks come closer when they do not fit. */
+.writing-timeline__ticks {
+	display: flex;
+	width: fit-content;
+	max-width: 100%;
+	height: 56px;
+}
+
+.writing-timeline__ticks > :is(a, i) {
+	width: 12px;
+	min-width: 0;
+	color: var(--muted);
+	font-size: 0.68rem;
+	font-style: normal;
+	line-height: 1;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.writing-timeline__ticks > ::before {
+	--length: 8px;
+	content: "";
+	display: block;
+	width: min(3px, 50%);
+	height: var(--length);
+	margin-block: calc((40px - var(--length)) / 2);
+	border-radius: 2px;
+	background: var(--ink);
+	opacity: 0.18;
+}
+
+.writing-timeline__ticks > i.is-month::before {
+	--length: 16px;
+	opacity: 0.55;
+}
+
+.writing-timeline__ticks > a::before {
+	--length: 24px;
+	opacity: 1;
+}
+
 .post-link {
 	text-decoration: none;
 }
@@ -1109,7 +1155,8 @@ blockquote {
 /* High-contrast mode replaces the colors, which hides the marks and shows all labels. */
 @media (forced-colors: active) {
 	.section-rail a::before,
-	.section-rail i::before {
+	.section-rail i::before,
+	.writing-timeline__ticks > ::before {
 		background: CanvasText;
 	}
 
@@ -1123,7 +1170,8 @@ blockquote {
 	.section-rail,
 	.section-list,
 	.section-button,
-	.section-menu {
+	.section-menu,
+	.writing-timeline {
 		display: none !important;
 	}
 }
