@@ -28,13 +28,49 @@
     return links;
   }
 
-  const trackedLinks = [buildLinks(rail), buildLinks(menu)];
+  const railLinks = buildLinks(rail);
+  const trackedLinks = [railLinks, buildLinks(menu)];
   buildLinks(list);
+
+  // The rail is a ruler: each section has a long tick, and each block of its text a short one.
+  const blocks = new Map();
+  let item;
+  for (const block of content.children) {
+    const index = sections.indexOf(block);
+    if (index >= 0) {
+      item = railLinks[index].parentElement;
+      blocks.set(railLinks[index], block);
+    } else if (item) {
+      const tick = document.createElement('i');
+      item.append(tick);
+      blocks.set(tick, block);
+    }
+  }
+  for (const { parentElement: section } of railLinks) {
+    section.style.setProperty('--ticks', section.childElementCount);
+  }
+
   // Browsers without popover support keep only the list at the top.
   if (!('popover' in menu)) {
     button.remove();
     menu.remove();
   }
+
+  function updateRuler() {
+    // The ticks of the blocks on the screen stand out, like the thumb of a scrollbar.
+    const seen = [...blocks.values()].map((block) => {
+      const { top, bottom, height } = block.getBoundingClientRect();
+      const visible = Math.min(bottom, window.innerHeight) - Math.max(top, 0);
+      const share = visible / Math.max(1, Math.min(height, window.innerHeight));
+      return Math.min(1, Math.max(0, share)).toFixed(2);
+    });
+    [...blocks.keys()].forEach((tick, index) => tick.style.setProperty('--seen', seen[index]));
+
+    // Whole pixels keep the ticks sharp. A long post or a low window brings them closer.
+    const space = Math.floor((window.innerHeight - 160) / blocks.size);
+    rail.style.setProperty('--tick', `${Math.min(7, Math.max(3, space))}px`);
+  }
+
   let queued = false;
   let lastY = window.scrollY;
   let scrollingUp = false;
@@ -49,11 +85,12 @@
     const finished = end <= 0;
     const reading = start <= 0;
 
+    if (rail.offsetHeight) updateRuler();
     const progress = finished ? 1 : reading ? -start / (end - start) : 0;
     bar.style.transform = `scaleX(${progress})`;
 
-    // Before the first section, the rail shows its labels as an overview.
-    rail.classList.toggle('is-compact', reading);
+    // Before the first section, the rail is a list of labels. Then it becomes the ruler.
+    rail.classList.toggle('is-ruler', reading);
     const passed = tops.filter((top) => top <= readingLine).length;
     const current = finished ? sections.length - 1 : passed - 1;
     for (const links of trackedLinks) {

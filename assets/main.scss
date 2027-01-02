@@ -965,40 +965,72 @@ blockquote {
 		display: none;
 	}
 
+	/* A ruler with a long tick for each section and a short tick for each paragraph.
+	   The idea is from the timeline of Peng Zheng: https://www.pengzhe.ng/#timeline */
 	.section-rail:not([hidden]) {
+		--mark: min(3px, calc(var(--tick) / 2));
 		position: fixed;
 		z-index: 1;
-		top: 50%;
-		right: 28px;
+		inset: 0 0 0 auto;
 		display: block;
-		transform: translateY(-50%);
+		height: fit-content;
+		margin: auto 0;
 	}
 
-	.section-rail a {
+	.section-rail li {
 		position: relative;
-		display: block;
-		width: 44px;
 		height: 42px;
 		transition: height 320ms ease;
 	}
 
-	/* The line. It grows from the right edge. */
-	.section-rail a::after {
-		content: "";
-		position: absolute;
-		top: calc(50% - 1px);
-		right: 0;
-		width: 32px;
-		height: 2px;
-		background: var(--faint);
-		transform: scaleX(0.4);
-		transform-origin: 100% 50%;
-		transition:
-			transform 260ms ease,
-			background-color 260ms ease;
+	.section-rail a,
+	.section-rail i {
+		position: relative;
+		display: block;
+		width: 72px;
+		height: var(--tick);
 	}
 
-	/* The label fills the margin between the text column and the line. */
+	.section-rail a {
+		z-index: 1;
+		height: 42px;
+		transition: height 320ms ease;
+	}
+
+	.section-rail i {
+		visibility: hidden;
+		opacity: 0;
+		transition:
+			opacity 260ms ease,
+			visibility 260ms;
+	}
+
+	/* The mark. All marks have the same center, 44px from the edge of the window. */
+	.section-rail a::before,
+	.section-rail i::before {
+		--length: 8px;
+		content: "";
+		position: absolute;
+		top: calc((100% - var(--mark)) / 2);
+		right: calc(44px - var(--length) / 2);
+		width: var(--length);
+		height: var(--mark);
+		border-radius: 2px;
+		background: var(--ink);
+		opacity: calc(0.18 + 0.82 * var(--seen, 0));
+		transition:
+			width 240ms ease-out,
+			right 240ms ease-out,
+			opacity 240ms ease-out;
+	}
+
+	.section-rail a::before {
+		--length: 16px;
+		opacity: 0.55;
+	}
+
+	/* The label fills the margin between the text column and the ruler.
+	   It fades with its color: a fade with opacity makes Chrome draw the marks blurred. */
 	.section-rail span {
 		position: absolute;
 		top: 50%;
@@ -1010,37 +1042,56 @@ blockquote {
 		line-height: 1.35;
 		text-align: right;
 		transform: translateY(-50%);
-		transition:
-			opacity 260ms ease,
-			color 260ms ease;
+		transition: color 200ms ease;
 		-webkit-box-orient: vertical;
 		-webkit-line-clamp: 2;
 	}
 
-	.section-rail.is-compact a {
-		height: 24px;
+	.section-rail.is-ruler li {
+		height: calc(var(--ticks) * var(--tick));
 	}
 
-	.section-rail.is-compact span {
-		opacity: 0;
+	.section-rail.is-ruler a {
+		height: var(--tick);
+	}
+
+	.section-rail.is-ruler i {
+		visibility: visible;
+		opacity: 1;
+	}
+
+	.section-rail.is-ruler span {
+		color: transparent;
 		pointer-events: none;
+		transform: translateY(-50%);
+	}
+
+	.section-rail a[aria-current]::before {
+		--length: 24px;
+		opacity: 1;
+	}
+
+	.section-rail a:hover::before,
+	.section-rail a:focus-visible::before {
+		--length: 34px;
+		opacity: 1;
 	}
 
 	.section-rail a:hover span,
 	.section-rail a:focus-visible span {
 		color: var(--ink);
-		opacity: 1;
+	}
+}
+
+/* High-contrast mode replaces the colors, which hides the marks and shows all labels. */
+@media (forced-colors: active) {
+	.section-rail a::before,
+	.section-rail i::before {
+		background: CanvasText;
 	}
 
-	.section-rail a:hover::after,
-	.section-rail a:focus-visible::after {
-		background: var(--ink);
-		transform: scaleX(0.7);
-	}
-
-	.section-rail a[aria-current]::after {
-		background: var(--ink);
-		transform: scaleX(1);
+	.section-rail.is-ruler a:not(:hover, :focus-visible) span {
+		opacity: 0;
 	}
 }
 
