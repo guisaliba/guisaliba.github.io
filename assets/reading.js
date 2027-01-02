@@ -148,9 +148,10 @@
     dragged = false;
   });
   rail.addEventListener('pointermove', (event) => {
-    const { top, right, bottom } = rail.getBoundingClientRect();
+    // Look at the middle of the rail. At its edge, the scrollbar of some browsers covers the ticks.
+    const { top, right, bottom, left } = rail.getBoundingClientRect();
     const y = Math.min(bottom - 1, Math.max(top + 1, event.clientY));
-    const tick = document.elementFromPoint(right - 1, y)?.closest('.section-rail a, .section-rail i');
+    const tick = document.elementFromPoint((left + right) / 2, y)?.closest('.section-rail a, .section-rail i');
     if (!tick) return;
     setActive(tick);
     const pulled = event.buttons === 1 && Math.abs(event.clientY - pressY) > 4;
