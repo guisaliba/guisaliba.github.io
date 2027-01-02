@@ -11,6 +11,7 @@
 {%- if years > 0 -%}{%- assign name_step = 3 -%}{%- endif -%}
 {%- if years > 2 -%}{%- assign name_step = 12 -%}{%- endif -%}
 <div class="writing-timeline" aria-hidden="true">
+  <a class="writing-timeline__label" tabindex="-1"></a>
   <div class="writing-timeline__ticks">
     {%- for post in posts -%}
       {%- assign year_months = post.date | date: "%Y" | minus: first_year | times: 12 -%}
@@ -36,3 +37,4 @@
     {%- endfor -%}
   </div>
 </div>
+<script src="{{ '/assets/timeline.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

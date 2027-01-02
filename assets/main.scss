@@ -588,15 +588,55 @@ img {
 
 /* Timeline of the posts: a short tick for each week, a longer one for each new month, a dark one for each post. */
 .writing-timeline {
+	container-type: inline-size;
 	margin-bottom: 22px;
+}
+
+/* The label is centered on the tick of its post (--x), but it stays inside the column. */
+.writing-timeline__label {
+	display: grid;
+	grid-template-columns: auto auto;
+	align-content: end;
+	gap: 0.8em;
+	width: fit-content;
+	height: 1.5em;
+	font-size: 0.78rem;
+	line-height: 1.5;
+	text-decoration: none;
+	transform: translateX(clamp(0px, calc(var(--x, 0px) - 50%), calc(100cqw - 100%)));
+	visibility: hidden;
+	opacity: 0;
+	transition: opacity 200ms ease, visibility 200ms;
+}
+
+.writing-timeline:has(.is-active) .writing-timeline__label {
+	visibility: visible;
+	opacity: 1;
+}
+
+.writing-timeline__label time {
+	color: var(--muted);
+	white-space: nowrap;
+}
+
+.writing-timeline__label span {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 1;
 }
 
 /* The ticks come closer when they do not fit. */
 .writing-timeline__ticks {
+	position: relative;
 	display: flex;
 	width: fit-content;
 	max-width: 100%;
 	height: 56px;
+	cursor: pointer;
+	touch-action: pan-y;
+	-webkit-user-select: none;
+	user-select: none;
 }
 
 .writing-timeline__ticks > :is(a, i) {
@@ -620,6 +660,10 @@ img {
 	border-radius: 2px;
 	background: var(--ink);
 	opacity: 0.18;
+	transition:
+		height 240ms ease-out,
+		margin 240ms ease-out,
+		background-color 240ms ease-out;
 }
 
 .writing-timeline__ticks > i.is-month::before {
@@ -630,6 +674,36 @@ img {
 .writing-timeline__ticks > a::before {
 	--length: 24px;
 	opacity: 1;
+}
+
+.writing-timeline__ticks > .is-active::before {
+	--length: 34px;
+	background: var(--accent);
+	transition-duration: 50ms;
+}
+
+/* The link of the active post covers the ruler, so a click between two posts also opens it. */
+.writing-timeline__ticks > .is-active::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+}
+
+/* A finger that holds a link opens the menu of the browser. On a touch screen, the label is the link. */
+@media (hover: none) {
+	.writing-timeline__ticks > a {
+		pointer-events: none;
+	}
+}
+
+.post-list > li {
+	transition: opacity 200ms ease;
+}
+
+/* The delay keeps the list still when the pointer only crosses the ruler. */
+.post-list:has(> .is-active) > li:not(.is-active) {
+	opacity: 0.3;
+	transition-delay: 120ms;
 }
 
 .post-link {
@@ -1320,6 +1394,14 @@ blockquote {
 	.archive-heading {
 		align-items: flex-start;
 		flex-direction: column;
+	}
+
+	.writing-timeline__label {
+		height: 3em;
+	}
+
+	.writing-timeline__label span {
+		-webkit-line-clamp: 2;
 	}
 
 	.post-header-meta {
