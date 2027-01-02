@@ -942,7 +942,7 @@ blockquote {
 	position: absolute;
 	bottom: calc(16px + env(safe-area-inset-bottom));
 	left: 50%;
-	width: min(100% - 28px, 400px);
+	width: min(100% - 48px, 400px);
 	max-height: calc(100% - 96px);
 	padding: 14px 18px;
 	overflow: auto;
