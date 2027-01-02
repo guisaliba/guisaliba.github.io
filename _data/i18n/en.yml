@@ -33,7 +33,7 @@ post:
   sections: In this post
 date:
   months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
-footer: Copyright &copy; 2026 Guilherme Saliba
+footer: Copyright &copy; :year Guilherme Saliba
 feed:
   title: guisaliba writings
   description: My journey as a software engineer and human. Notes, posts, and things I learn along the way.

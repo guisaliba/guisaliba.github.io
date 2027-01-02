@@ -33,7 +33,7 @@ post:
   sections: Neste texto
 date:
   months: [Jan, Fev, Mar, Abr, Mai, Jun, Jul, Ago, Set, Out, Nov, Dez]
-footer: Copyright &copy; 2026 Guilherme Saliba
+footer: Copyright &copy; :year Guilherme Saliba
 feed:
   title: textos de guisaliba
   description: Minha jornada como engenheiro de software e humano. Anotações, textos e coisas que aprendo pelo caminho.

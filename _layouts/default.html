@@ -55,7 +55,8 @@
     </main>
 
     <footer class="site-footer shell">
-      {{ strings.footer }}
+      {%- assign year = site.time | date: "%Y" %}
+      {{ strings.footer | replace: ":year", year }}
     </footer>
   </body>
 </html>
